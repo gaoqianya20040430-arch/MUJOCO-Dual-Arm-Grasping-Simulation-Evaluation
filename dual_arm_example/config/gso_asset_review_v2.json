@@ -1,0 +1,47 @@
+{
+  "status": "pre_split_visual_review_not_protocol_freeze",
+  "review_date": "2026-12-14",
+  "reviewer": "Codex visual inspection of all six native MuJoCo render pages",
+  "qualification": "results/gso_geometry_v2/manifest.json",
+  "render_manifest": "results/gso_asset_review_v2/manifest.json",
+  "geometry_family_review": "results/gso_family_review_v2/manifest.json",
+  "scope": "All 70 new assets. No grasp candidates, outcomes or test seeds used.",
+  "eligibility_rule": "For the proposed single rigid object primary benchmark, hold out scans containing disconnected independently movable items and scans whose principal body is visibly a soft bag. Static support alone is insufficient. These are pre-label semantic scope decisions, not grasp-failure exclusions.",
+  "flagged_assets": [
+    {"object_id": "gso_m2_002", "reason": "multi_component_scan", "evidence": "Hammer-ball toy frame, balls and a separate hammer appear in one scan."},
+    {"object_id": "gso_m2_005", "reason": "multi_component_scan", "evidence": "LEGO play scene contains spatially separate structures and pieces."},
+    {"object_id": "gso_m2_027", "reason": "multi_component_scan", "evidence": "Peg board and a separate hammer are combined in one scan."},
+    {"object_id": "gso_m2_049", "reason": "multi_component_scan", "evidence": "Several separate toy mice are combined in one scan."},
+    {"object_id": "gso_m2_064", "reason": "multi_component_scan", "evidence": "LEGO structures and separate game cards are combined in one scan."},
+    {"object_id": "gso_m2_070", "reason": "multi_component_scan", "evidence": "Several separate construction vehicles are combined in one scan."},
+    {"object_id": "gso_m2_052", "reason": "soft_principal_body", "evidence": "Fabric lunch bag with zipper and carrying handle; rigid scan is only an approximation."},
+    {"object_id": "gso_m2_056", "reason": "soft_principal_body", "evidence": "Fabric lunch bag with zipper and carrying handle; rigid scan is only an approximation."},
+    {"object_id": "gso_m2_066", "reason": "soft_principal_body", "evidence": "Fabric lunch bag with zipper and carrying handle; rigid scan is only an approximation."}
+  ],
+  "unflagged_status": "provisional_rigid_scan_proxy_not_guaranteed_graspable",
+  "category_overrides": {
+    "gso_m2_002": "toys",
+    "gso_m2_027": "toys",
+    "gso_m2_017": "household",
+    "gso_m2_037": "household",
+    "gso_m2_050": "household",
+    "gso_m2_041": "household",
+    "gso_m2_065": "household"
+  },
+  "category_override_reason": "Classify the actual rendered asset: a packaged product is a household carton, and hammer play sets are toys. Original metadata categories remain preserved in acquisition manifests.",
+  "proposed_family_constraints": [
+    {"family": "remington_hair_straighteners", "object_ids": ["gso_m2_011", "gso_m2_016"], "basis": "Same product family; keep together conservatively."},
+    {"family": "razer_gaming_mice", "object_ids": ["gso_m2_021", "gso_m2_026", "gso_mouse"], "basis": "Related mouse family includes an already seen development asset; all must stay in development."},
+    {"family": "threshold_square_rim_plates", "object_ids": ["gso_m2_034", "gso_m2_063"], "basis": "Visually matching square-rim design in different sizes; keep together."},
+    {"family": "epson_labelworks_tape_reels", "object_ids": ["gso_m2_037", "gso_m2_050"], "basis": "Visually matching packaging with different tape sizes; keep together."},
+    {"family": "olive_kids_lunch_boxes", "object_ids": ["gso_m2_052", "gso_m2_066"], "basis": "Related soft lunch bag designs; both currently flagged from the primary rigid scope."}
+  ],
+  "unresolved_similarity_pairs": [
+    {"object_ids": ["gso_m2_062", "gso_bowl"], "note": "Same retailer and similar bowl shape; inspect original development asset alongside the new render before final family assignment."},
+    {"object_ids": ["gso_m2_014", "gso_m2_044"], "note": "Strong shape similarity across plate brands and sizes. Approximate vertex distance does not establish identity."},
+    {"object_ids": ["gso_m2_018", "gso_m2_028", "gso_m2_055"], "note": "Similar round bowl geometry with different rim/foot details; do not automatically equate all bowls."}
+  ],
+  "limitations": "Visual judgments from one fixed view per model are provisional, not material measurements or a proof of watertightness/rigidity. All scans remain rigid proxies with assumed mass and friction. Mechanical reachability and grasp success have not been evaluated for new objects.",
+  "test_execution_allowed": false,
+  "split_frozen": false
+}

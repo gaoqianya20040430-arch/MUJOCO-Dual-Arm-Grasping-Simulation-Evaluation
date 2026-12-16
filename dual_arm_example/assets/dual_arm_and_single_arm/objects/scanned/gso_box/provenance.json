@@ -1,0 +1,40 @@
+{
+  "name": "gso_box",
+  "upstream_name": "KS_Chocolate_Cube_Box_Assortment_By_Neuhaus_2010_Ounces",
+  "scene": "assets\\dual_arm_and_single_arm\\scenes\\scene_gso_box.xml",
+  "native_extent_m": [
+    0.17022300089266723,
+    0.18447400943853742,
+    0.1722569940093049
+  ],
+  "settled_extent_m": [
+    0.1687312395381621,
+    0.18375087983587435,
+    0.17013111246100787
+  ],
+  "candidate_aabb_extent_m": [
+    0.18178209458130526,
+    0.1929633686489003,
+    0.18404809751196757
+  ],
+  "assumed_mass_kg": 0.19999999999983628,
+  "friction": [
+    1.2,
+    0.02,
+    0.002
+  ],
+  "scale": 1.0,
+  "collision_geoms": 32,
+  "settled_bottom_m": -3.8133450770586746e-05,
+  "settled_aabb_bottom_m": -0.011107253573354375,
+  "settled_center_m": [
+    0.007522648780168714,
+    0.5973686164073732,
+    0.08091679518262941
+  ],
+  "settled_speed": 5.926235451930332e-13,
+  "physics_parameters": "Controlled assumptions, not measured real-object properties",
+  "assets_license": "CC-BY-4.0",
+  "xml_license": "MIT",
+  "source": "https://github.com/kevinzakka/mujoco_scanned_objects/tree/main/models/KS_Chocolate_Cube_Box_Assortment_By_Neuhaus_2010_Ounces"
+}

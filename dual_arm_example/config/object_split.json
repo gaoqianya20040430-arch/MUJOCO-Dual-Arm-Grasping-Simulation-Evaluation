@@ -1,0 +1,29 @@
+{
+  "version": 0,
+  "status": "draft_incomplete_do_not_use_as_test_benchmark",
+  "target_total": 80,
+  "target_development": 40,
+  "target_test": 40,
+  "development_objects": [
+    "scene_gso_airplane",
+    "scene_gso_bottle",
+    "scene_gso_bowl",
+    "scene_gso_box",
+    "scene_gso_frypan",
+    "scene_gso_hammer",
+    "scene_gso_mouse",
+    "scene_gso_mug",
+    "scene_gso_rhino",
+    "scene_gso_scissors"
+  ],
+  "test_objects": [],
+  "remaining_development_to_select": 30,
+  "remaining_test_to_select": 40,
+  "test_execution_allowed": false,
+  "selection_basis": "All70 new assets acquired and static-qualified; pre-label visual review flags9 for multi-component scans or soft principal bodies. Family review and stratification remain pending; no new asset assigned to development or test.",
+  "new_asset_review": "gso_asset_review_v2.json",
+  "provisional_unflagged_total_including_known10": 71,
+  "target80_requires_semantic_resolution_or_replacement_count": 9,
+  "history_rule": "All ten listed objects have been inspected during development and must never be relabeled as unseen test objects.",
+  "environment_decision": "User chose tabletop and a fresh baseline. Existing ground outcomes cannot be pooled into that baseline."
+}

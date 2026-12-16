@@ -2,6 +2,7 @@
 # Every key maps 1:1 to bimanual_grasp/config.py; CLI flags and `--set a.b=v` override it.
 
 sampling:
+  noise_mode: sequence       # scene_repeat shares initial perturbations in paired comparisons
   method: aabb              # aabb | visual
   num_candidates: 100       # report 5.1 used 1000 per object
   repeat_per_candidate: 1   # report 3.8.5 REPEAT_PER_CAND
@@ -26,6 +27,15 @@ stage:
 
 planning:
   enabled: true             # false = legacy jump-to-target (ablation)
+  profile: minjerk           # minjerk | ruckig (local state-to-state progress)
+  max_lin_jerk: 6.0          # Ruckig Cartesian limits, not joint-space limits
+  max_ang_acc: 3.0
+  max_ang_jerk: 12.0
+  collision_mode: "off"     # off | audit | reject; quote YAML's boolean-like word
+  collision_tolerance: 0.001
+  collision_avoidance: false
+  collision_margin: 0.005
+  collision_detection_distance: 0.06
   max_lin_vel: 0.35
   max_lin_acc: 1.5
   max_ang_vel: 1.5
@@ -49,6 +59,7 @@ quality:
   w_coordination: 0.10
 
 run:
+  restore_integration_state: false  # paired comparisons can restore complete solver history
   headless: false
   seed: 0
   verbose: false

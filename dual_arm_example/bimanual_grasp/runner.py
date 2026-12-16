@@ -6,6 +6,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import contextlib
 import time
 from pathlib import Path
@@ -21,6 +22,12 @@ from .results import ResultLogger, StageRecorder, CANDIDATE_FIELDS, STAGE_FIELDS
 from .scene import discover_freejoint_object, object_aabb_world, object_pose, list_scenes, object_label
 from .sim import SimContext
 from . import viewer as vw
+
+
+def paired_noise_rng(seed, scene, repeat):
+    """Common initialization perturbation, independent of method/candidate order."""
+    digest = hashlib.sha256(f'{seed}:{scene}:{repeat}'.encode()).digest()
+    return np.random.default_rng(int.from_bytes(digest[:8], 'little'))
 
 
 def build_arg_parser():
@@ -62,7 +69,7 @@ def config_from_args(args) -> EvalConfig:
     for kv in args.set:
         k, v = kv.split("=", 1)
         import yaml
-        set_dotted(ov, k, yaml.safe_load(v))
+        set_dotted(ov, k, v if k in ('planning.profile','planning.collision_mode') else yaml.safe_load(v))
     cfg_path = args.config if args.config and Path(args.config).exists() else None
     return load_config(cfg_path, ov)
 
@@ -119,7 +126,9 @@ def evaluate_scene(scene_path, cfg: EvalConfig, logger: ResultLogger, rng):
             for rep in range(cfg.sampling.repeat_per_candidate):
                 vw.clear_skip()
                 ctx.load_state(init_state)
-                ctx.apply_qpos_noise(cfg.sampling.qpos_noise_std, rng)
+                noise_rng = (paired_noise_rng(cfg.run.seed, ctx.scene_name, rep)
+                             if cfg.sampling.noise_mode == 'scene_repeat' else rng)
+                ctx.apply_qpos_noise(cfg.sampling.qpos_noise_std, noise_rng)
                 ident = dict(scene=ctx.scene_name, object=label, object_body=obj.body_name,
                              method=cfg.sampling.method, candidate_id=i, repeat_id=rep, trial_id=trial)
                 rec = StageRecorder(stage_sink, ident, ctx.data, obj.body_id)
@@ -155,6 +164,13 @@ def evaluate_scene(scene_path, cfg: EvalConfig, logger: ResultLogger, rng):
 
 
 def run(cfg: EvalConfig):
+    if cfg.sampling.noise_mode not in ('sequence', 'scene_repeat'):
+        raise ValueError('sampling.noise_mode must be sequence or scene_repeat')
+    if cfg.planning.profile not in ('minjerk','ruckig'):
+        raise ValueError('planning.profile must be minjerk or ruckig')
+    if cfg.planning.profile == 'ruckig':
+        from .ruckig_profile import RuckigProgress
+        RuckigProgress(1., 1., 1.)  # fail before opening output files if the backend is unavailable
     rng = np.random.default_rng(cfg.run.seed)
     scenes = list_scenes(cfg.run.scenes)
     if cfg.run.max_scenes:
@@ -167,12 +183,14 @@ def run(cfg: EvalConfig):
     run_cfg["scenes_resolved"] = [s.name for s in scenes]
     logger.save_json("run_config", run_cfg)
     summary = {}
-    for s in scenes:
-        if vw.quit_requested():
-            break
-        summary[s.stem] = evaluate_scene(s, cfg, logger, rng)
-        logger.save_json("summary_all", summary)
-    logger.close()
+    try:
+        for s in scenes:
+            if vw.quit_requested():
+                break
+            summary[s.stem] = evaluate_scene(s, cfg, logger, rng)
+            logger.save_json("summary_all", summary)
+    finally:
+        logger.close()
     print("\n[DONE] results in:", logger.root)
     return logger.root
 

@@ -26,6 +26,7 @@ from .results import StageRecorder, STAGES
 from .scene import ObjectInfo, object_pose
 from .sim import SimContext
 from . import viewer as vw
+from .collision import RobotCollision, RobotCollisionMonitor
 
 
 class StageFailure(Exception):
@@ -54,6 +55,11 @@ class CandidateEvaluator:
                                           obj.collision_geom_ids, cfg.stage.contact_mode)
         self._paths_for_markers = []
         self._cand = None
+        if cfg.planning.collision_mode not in ('off','audit','reject'):
+            raise ValueError('collision_mode must be off, audit or reject')
+        self.collision_monitor = (RobotCollisionMonitor(ctx, obj)
+                                  if cfg.planning.collision_mode != 'off' else None)
+        self._stage_name = ''
 
     # ------------------------------------------------------------------ helpers
     def _log(self, msg):
@@ -78,6 +84,8 @@ class CandidateEvaluator:
             if st == "paused":
                 continue
             k += 1
+            if self.collision_monitor is not None:
+                self.collision_monitor.check_actual(self._stage_name != STAGES[0][1])
             self._markers(k)
             if check is not None:
                 check(k)
@@ -139,6 +147,10 @@ class CandidateEvaluator:
         self._paths_for_markers = []
         m = _nan_metrics()
         stage_name = STAGES[0][1]
+        start_sim_time = float(d.time)
+        if self.collision_monitor is not None:
+            self.collision_monitor.reset()
+            ctx.command_guard = lambda q: self.collision_monitor.check_command(q, self._stage_name != STAGES[0][1])
         try:
             mujoco.mj_forward(ctx.model, d)
             z0 = float(d.xpos[self.obj.body_id][2])
@@ -150,6 +162,7 @@ class CandidateEvaluator:
 
             # ---------------- Stage 1: pre-grasp (planned, obstacle-aware) ----------------
             idx, stage_name = STAGES[0]
+            self._stage_name = stage_name
             self._log(f"[cand] Stage1 -> pregrasp L={pre_l.pos.round(3)} R={pre_r.pos.round(3)}")
             sl = Waypoint(*ctx.left.site_pose(d), "start")
             sr = Waypoint(*ctx.right.site_pose(d), "start")
@@ -165,6 +178,7 @@ class CandidateEvaluator:
 
             # ---------------- Stage 2: guarded straight approach ----------------
             idx, stage_name = STAGES[1]
+            self._stage_name = stage_name
             err = self._move(pre_l, g_l, pre_r, g_r, rc.gripper_open, True,
                              cfg.planning.approach_speed_scale, 0.8, m)
             if err:
@@ -178,6 +192,7 @@ class CandidateEvaluator:
 
             # ---------------- Stage 3: close & contact ----------------
             idx, stage_name = STAGES[2]
+            self._stage_name = stage_name
             T_gl, T_gr = to_mink_se3(g_l.pos, g_l.rot), to_mink_se3(g_r.pos, g_r.rot)
             self._hold_targets(T_gl, T_gr, sc.close_time, rc.gripper_close)
             mujoco.mj_forward(ctx.model, d)
@@ -204,6 +219,7 @@ class CandidateEvaluator:
 
             # ---------------- Stage 4: lift ----------------
             idx, stage_name = STAGES[3]
+            self._stage_name = stage_name
             lift = ObjectLiftPlan(obj_p, obj_R, sc.lift_height, cfg.planning)
             lift_T = lift.duration if cfg.planning.enabled else 1.0
             miss = {"n": 0}
@@ -243,6 +259,7 @@ class CandidateEvaluator:
 
             # ---------------- Stage 5: hold ----------------
             idx, stage_name = STAGES[4]
+            self._stage_name = stage_name
             T_final = to_mink_se3(obj_p + np.array([0, 0, sc.lift_height]), obj_R)
             Tl, Tr = T_final.multiply(T_ol), T_final.multiply(T_or)
             acc = dict(v2=0.0, w2=0.0, n=0, contact=0, slip=0.0, fsum=0.0, fcnt=0, dmin=np.inf, miss=0,
@@ -309,6 +326,10 @@ class CandidateEvaluator:
                 recorder.record(STAGES[[s for _, s in STAGES].index(e.stage)][0], e.stage, False, e.reason,
                                 **{k: v for k, v in e.metrics.items()})
             recorder.fill_skipped(e.stage, e.reason)
+        except RobotCollision as e:
+            m.update(fail_stage=stage_name, fail_reason=str(e))
+            recorder.record(STAGES[[s for _,s in STAGES].index(stage_name)][0],stage_name,False,str(e))
+            recorder.fill_skipped(stage_name,str(e))
         except _Abort as e:
             m.update(fail_stage=stage_name, fail_reason=str(e))
             recorder.record(STAGES[[s for _, s in STAGES].index(stage_name)][0], stage_name, False, str(e))
@@ -323,6 +344,11 @@ class CandidateEvaluator:
                 import traceback
                 traceback.print_exc()
 
+        finally:
+            ctx.command_guard = None
+        m['execution_time'] = float(d.time)-start_sim_time
+        if self.collision_monitor is not None:
+            m.update(self.collision_monitor.metrics())
         q, terms = quality_score(m, sc.lift_height, sc.hold_time, cfg.quality)
         m["quality_score"] = q
         m.update(terms)

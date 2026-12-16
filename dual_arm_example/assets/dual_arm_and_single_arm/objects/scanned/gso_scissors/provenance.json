@@ -1,0 +1,40 @@
+{
+  "name": "gso_scissors",
+  "upstream_name": "Diamond_Visions_Scissors_Red",
+  "scene": "assets\\dual_arm_and_single_arm\\scenes\\scene_gso_scissors.xml",
+  "native_extent_m": [
+    0.07666199772631656,
+    0.20956900776054893,
+    0.014596999929910068
+  ],
+  "settled_extent_m": [
+    0.0736828075692815,
+    0.2087880546999643,
+    0.011432804553213115
+  ],
+  "candidate_aabb_extent_m": [
+    0.08147828404518448,
+    0.21359338973505704,
+    0.018701702141313267
+  ],
+  "assumed_mass_kg": 0.19999999999997847,
+  "friction": [
+    1.2,
+    0.02,
+    0.002
+  ],
+  "scale": 1.0,
+  "collision_geoms": 32,
+  "settled_bottom_m": -2.3778519619806725e-05,
+  "settled_aabb_bottom_m": -0.0031187839983728583,
+  "settled_center_m": [
+    0.014411309590517313,
+    0.6009000058270911,
+    0.006232067072283775
+  ],
+  "settled_speed": 1.5636889116017914e-11,
+  "physics_parameters": "Controlled assumptions, not measured real-object properties",
+  "assets_license": "CC-BY-4.0",
+  "xml_license": "MIT",
+  "source": "https://github.com/kevinzakka/mujoco_scanned_objects/tree/main/models/Diamond_Visions_Scissors_Red"
+}

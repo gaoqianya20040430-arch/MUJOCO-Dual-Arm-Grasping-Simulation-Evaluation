@@ -1,0 +1,16 @@
+# Development pilot only; same hybrid execution, explicit reach enforcement.
+planning:
+  profile: minjerk
+  collision_mode: reject
+  collision_avoidance: true
+  collision_margin: 0.005
+  collision_detection_distance: 0.06
+  collision_tolerance: 0.001
+sampling:
+  num_candidates: 40
+  qpos_noise_std: 0.005
+  noise_mode: scene_repeat
+stage:
+  enforce_reach: true
+run:
+  restore_integration_state: true

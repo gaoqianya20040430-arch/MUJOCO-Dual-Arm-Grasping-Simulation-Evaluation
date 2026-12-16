@@ -60,13 +60,17 @@ def _local(points, p, Rm):
     return (points - p) @ Rm
 
 
-def evaluate_grasp(points, normals, tree, p, Rm, g: GripperGeometry, sp: SamplerParams):
+def evaluate_grasp(points, normals, tree, p, Rm, g: GripperGeometry, sp: SamplerParams, diagnostics=None):
     """Return (ok, p_centered, width, n_left, n_right, antipodal, n_inside) for a gripper pose."""
     W2 = g.max_width / 2
+    def reject(reason):
+        if diagnostics is not None:
+            diagnostics[reason] = diagnostics.get(reason, 0) + 1
+        return None
     reach = W2 + g.finger_thickness + g.finger_length + g.palm_depth
     idx = tree.query_ball_point(p, reach)
     if len(idx) < sp.min_side_points * 2:
-        return None
+        return reject('too_few_nearby_points')
     q, nq = points[idx], normals[idx]
     j, a = Rm[:, 1], Rm[:, 2]
     for it in range(3):                                  # re-centre the jaws on the grasped material
@@ -75,7 +79,7 @@ def evaluate_grasp(points, normals, tree, p, Rm, g: GripperGeometry, sp: Sampler
         band = (xa <= 0.0) & (xa >= -g.finger_length) & (np.abs(xb) <= g.pad_half_width)
         inside = band & (np.abs(xj) <= W2)
         if inside.sum() < 2 * sp.min_side_points:
-            return None
+            return reject('too_few_points_in_closing_region')
         jmin, jmax = xj[inside].min(), xj[inside].max()
         shift = 0.5 * (jmin + jmax)
         if abs(shift) < 1e-4 or it == 2:
@@ -86,13 +90,13 @@ def evaluate_grasp(points, normals, tree, p, Rm, g: GripperGeometry, sp: Sampler
     palm_hit = ((xa < -g.finger_length) & (xa >= -g.finger_length - g.palm_depth)
                 & (np.abs(xj) <= W2 + g.finger_thickness) & (np.abs(xb) <= g.palm_half_width))
     if finger_hit.sum() > sp.max_collision_points or palm_hit.sum() > sp.max_collision_points:
-        return None
+        return reject('object_finger_or_palm_overlap')
     width = (jmax - jmin) + 2 * g.width_margin
     if not (g.min_width <= width <= g.max_width - 0.002):
-        return None
+        return reject('opening_out_of_range')
     n_left, n_right = int((inside & (xj < 0)).sum()), int((inside & (xj > 0)).sum())
     if min(n_left, n_right) < sp.min_side_points:
-        return None
+        return reject('insufficient_two_sided_support')
     # ground: lowest corner of the two open fingers and of the palm (worst case before closing)
     corners = []
     for s in (-1, 1):
@@ -101,7 +105,7 @@ def evaluate_grasp(points, normals, tree, p, Rm, g: GripperGeometry, sp: Sampler
                 for da in (0.0, -g.finger_length):
                     corners.append(p + Rm @ np.array([db, s * dj, da]))
     if min(c[2] for c in corners) < sp.ground_z + sp.ground_clearance:
-        return None
+        return reject('ground_clearance')
     # antipodal consistency of the contact normals near the two jaw extremes (eq. 4.40 term)
     left_c = inside & (xj <= jmin + 0.005)
     right_c = inside & (xj >= jmax - 0.005)

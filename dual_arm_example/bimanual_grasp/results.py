@@ -19,6 +19,8 @@ METRIC_FIELDS = [
     "min_contact_dist", "rel_pos_err", "rel_rot_err_deg", "contact_force_n_mean", "contact_force_n_count",
     "reach_err_pregrasp", "reach_err_grasp", "plan_time", "path_len_left", "path_len_right",
     "n_waypoints", "min_arm_separation",
+    "execution_time", "collision_samples", "predicted_collision_samples",
+    "max_collision_penetration", "collision_pair", "collision_pairs",
     "quality_score", "q_lift", "q_hold", "q_slip", "q_contact", "q_stability", "q_coordination",
     "fail_stage", "fail_reason", "wall_time_s",
 ]

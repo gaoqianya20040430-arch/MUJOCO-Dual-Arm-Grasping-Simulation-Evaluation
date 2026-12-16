@@ -1,0 +1,40 @@
+{
+  "name": "gso_rhino",
+  "upstream_name": "Schleich_African_Black_Rhino",
+  "scene": "assets\\dual_arm_and_single_arm\\scenes\\scene_gso_rhino.xml",
+  "native_extent_m": [
+    0.04111000164889759,
+    0.13750000690466135,
+    0.06012200116846812
+  ],
+  "settled_extent_m": [
+    0.03943322086504019,
+    0.13606817031534268,
+    0.05855205987839883
+  ],
+  "candidate_aabb_extent_m": [
+    0.05626333632622556,
+    0.1464365643209472,
+    0.07008490027758228
+  ],
+  "assumed_mass_kg": 0.19999999999995216,
+  "friction": [
+    1.2,
+    0.02,
+    0.002
+  ],
+  "scale": 1.0,
+  "collision_geoms": 32,
+  "settled_bottom_m": -2.069488329813421e-05,
+  "settled_aabb_bottom_m": -0.0035756504187783823,
+  "settled_center_m": [
+    6.0168017075928545e-05,
+    0.600103370259804,
+    0.031466799720012754
+  ],
+  "settled_speed": 2.368234626713408e-11,
+  "physics_parameters": "Controlled assumptions, not measured real-object properties",
+  "assets_license": "CC-BY-4.0",
+  "xml_license": "MIT",
+  "source": "https://github.com/kevinzakka/mujoco_scanned_objects/tree/main/models/Schleich_African_Black_Rhino"
+}

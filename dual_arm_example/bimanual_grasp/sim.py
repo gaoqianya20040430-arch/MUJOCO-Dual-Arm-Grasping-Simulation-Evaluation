@@ -92,9 +92,14 @@ class SimContext:
         self.dt = 1.0 / cc.control_freq
         self.physics_steps = int(np.ceil(self.dt / self.model.opt.timestep))
         self.viewer = None
+        self.command_guard = None        # optional collision checker, runs before issuing IK commands
         self.rate = _NoSleepRate(self.dt)
         self.tasks, self.limits = self._init_tasks()
         self.gravity_comp_dofs = np.concatenate([c.dof_adr for c in self.chains])
+        if cfg.planning.collision_avoidance:
+            from .collision import RobotCollisionMonitor
+            from .scene import discover_freejoint_object
+            self.limits += RobotCollisionMonitor(self,discover_freejoint_object(self.model)).avoidance_limits()
 
     # ---------------- IK tasks ----------------
     def _init_tasks(self):
@@ -157,6 +162,9 @@ class SimContext:
                             limits=self.limits)
         cfg.integrate_inplace(vel, self.dt)
 
+        if self.command_guard is not None:
+            self.command_guard(cfg.q)
+
         d = self.data
         for c in self.chains:
             d.ctrl[c.ctrl_adr] = cfg.q[c.qpos_adr]
@@ -188,14 +196,18 @@ class SimContext:
 
     # ---------------- state ----------------
     def save_state(self):
-        sz = mujoco.mj_stateSize(self.model, mujoco.mjtState.mjSTATE_FULLPHYSICS)
+        spec = (mujoco.mjtState.mjSTATE_INTEGRATION if self.cfg.run.restore_integration_state
+                else mujoco.mjtState.mjSTATE_FULLPHYSICS)
+        sz = mujoco.mj_stateSize(self.model, spec)
         buf = np.zeros(sz)
-        mujoco.mj_getState(self.model, self.data, buf, mujoco.mjtState.mjSTATE_FULLPHYSICS)
+        mujoco.mj_getState(self.model, self.data, buf, spec)
         return buf
 
     def load_state(self, buf):
         d = self.data
-        mujoco.mj_setState(self.model, d, buf, mujoco.mjtState.mjSTATE_FULLPHYSICS)
+        spec = (mujoco.mjtState.mjSTATE_INTEGRATION if self.cfg.run.restore_integration_state
+                else mujoco.mjtState.mjSTATE_FULLPHYSICS)
+        mujoco.mj_setState(self.model, d, buf, spec)
         d.ctrl[:] = 0
         if d.act is not None and d.act.size:
             d.act[:] = 0

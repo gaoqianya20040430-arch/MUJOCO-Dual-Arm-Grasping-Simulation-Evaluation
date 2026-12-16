@@ -83,6 +83,15 @@ class StageConfig:
 @dataclass
 class PlanningConfig:
     enabled: bool = True                # False -> legacy "jump target and track for fixed time"
+    profile: str = "minjerk"            # minjerk | ruckig (fixed Cartesian route, shared progress)
+    max_lin_jerk: float = 6.0           # m/s^3, Ruckig profile only
+    max_ang_acc: float = 3.0            # rad/s^2, Ruckig profile only
+    max_ang_jerk: float = 12.0          # rad/s^3, Ruckig profile only
+    collision_mode: str = "off"         # off | audit | reject (runtime control-tick checks)
+    collision_tolerance: float = 0.001  # penetration > 1 mm is a collision event
+    collision_avoidance: bool = False  # add Mink distance inequalities to differential IK
+    collision_margin: float = 0.005    # 5 mm target clearance for non-grasp pairs
+    collision_detection_distance: float = 0.06
     max_lin_vel: float = 0.35           # m/s   (peak of the min-jerk profile)
     max_lin_acc: float = 1.5            # m/s^2
     max_ang_vel: float = 1.5            # rad/s
@@ -98,6 +107,7 @@ class PlanningConfig:
 
 @dataclass
 class SamplingConfig:
+    noise_mode: str = 'sequence'       # sequence | scene_repeat (paired shared initialization)
     method: str = "aabb"                # "aabb" | "visual" (precomputed candidate file)
     num_candidates: int = 100           # report used 1000 per object
     repeat_per_candidate: int = 1       # report 3.8.5 REPEAT_PER_CAND
@@ -126,6 +136,7 @@ class QualityConfig:
 
 @dataclass
 class RunConfig:
+    restore_integration_state: bool = False  # opt-in complete solver warm-start restore for paired comparisons
     scenes: list = field(default_factory=list)   # empty -> all scenes/scene_*.xml
     headless: bool = False
     seed: int = 0

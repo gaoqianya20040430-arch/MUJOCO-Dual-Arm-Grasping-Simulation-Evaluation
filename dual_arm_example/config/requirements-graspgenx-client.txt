@@ -1,0 +1,4 @@
+# Client only; install into a separate environment if desired. No model import.
+pyzmq>=26,<28
+msgpack>=1.1,<2
+msgpack-numpy==0.4.8

@@ -1,0 +1,40 @@
+{
+  "name": "gso_bowl",
+  "upstream_name": "Cole_Hardware_Bowl_Scirocco_YellowBlue",
+  "scene": "assets\\dual_arm_and_single_arm\\scenes\\scene_gso_bowl.xml",
+  "native_extent_m": [
+    0.1134880027168731,
+    0.11489800204531411,
+    0.06186500155712591
+  ],
+  "settled_extent_m": [
+    0.11127216268350086,
+    0.11297692368423484,
+    0.061265321400902226
+  ],
+  "candidate_aabb_extent_m": [
+    0.12553704292989354,
+    0.12614787513687498,
+    0.08821110611643738
+  ],
+  "assumed_mass_kg": 0.19999999999956122,
+  "friction": [
+    1.2,
+    0.02,
+    0.002
+  ],
+  "scale": 1.0,
+  "collision_geoms": 32,
+  "settled_bottom_m": -2.4437138880438816e-05,
+  "settled_aabb_bottom_m": -0.009730114887368732,
+  "settled_center_m": [
+    -4.099037045471321e-06,
+    0.599224547798258,
+    0.03437543817084996
+  ],
+  "settled_speed": 1.499385399634099e-12,
+  "physics_parameters": "Controlled assumptions, not measured real-object properties",
+  "assets_license": "CC-BY-4.0",
+  "xml_license": "MIT",
+  "source": "https://github.com/kevinzakka/mujoco_scanned_objects/tree/main/models/Cole_Hardware_Bowl_Scirocco_YellowBlue"
+}

@@ -34,7 +34,7 @@ class GraspPair:
     approach_dot: float
 
 
-def pair_grasps(grasps: list[SingleGrasp], centroid, extent, shoulder_l, shoulder_r, pp: PairParams):
+def pair_grasps(grasps: list[SingleGrasp], centroid, extent, shoulder_l, shoulder_r, pp: PairParams, pair_filter=None):
     """Eq. 4.41-4.49: Cartesian product filtered by the feasibility function, ranked, diversified."""
     n = len(grasps)
     if n < 2:
@@ -74,6 +74,13 @@ def pair_grasps(grasps: list[SingleGrasp], centroid, extent, shoulder_l, shoulde
     ok &= (pre_L[:, 2] >= pp.ground_clearance) & (pre_R[:, 2] >= pp.ground_clearance)
     stats["after_ground"] = int(ok.sum())
     L, R, D, dot = L[ok], R[ok], D[ok], dot[ok]
+
+    if pair_filter is not None:
+        feasible = np.array([pair_filter(grasps[l], grasps[r]) for l, r in zip(L, R)], dtype=bool)
+        stats['pair_screen_checked'] = len(feasible)
+        stats['pair_screen_rejected'] = int((~feasible).sum())
+        L, R, D, dot = L[feasible], R[feasible], D[feasible], dot[feasible]
+        stats['after_pair_screen'] = len(L)
 
     # ranking: grasp quality, load sharing around the centroid, opposing approaches
     mid = 0.5 * (P[L] + P[R])

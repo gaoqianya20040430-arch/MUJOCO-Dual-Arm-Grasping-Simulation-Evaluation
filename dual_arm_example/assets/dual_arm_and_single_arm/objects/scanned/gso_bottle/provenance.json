@@ -1,0 +1,40 @@
+{
+  "name": "gso_bottle",
+  "upstream_name": "Marc_Anthony_Strictly_Curls_Curl_Envy_Perfect_Curl_Cream_6_fl_oz_bottle",
+  "scene": "assets\\dual_arm_and_single_arm\\scenes\\scene_gso_bottle.xml",
+  "native_extent_m": [
+    0.08410299865626741,
+    0.05600099959017911,
+    0.2234639931560058
+  ],
+  "settled_extent_m": [
+    0.07966685669727593,
+    0.0548886258542407,
+    0.22269177306189042
+  ],
+  "candidate_aabb_extent_m": [
+    0.09291497116016767,
+    0.07364559363193923,
+    0.2373685916419314
+  ],
+  "assumed_mass_kg": 0.19999999999964718,
+  "friction": [
+    1.2,
+    0.02,
+    0.002
+  ],
+  "scale": 1.0,
+  "collision_geoms": 32,
+  "settled_bottom_m": -1.2801817306902497e-05,
+  "settled_aabb_bottom_m": -0.005664500615657845,
+  "settled_center_m": [
+    0.0022325010736109104,
+    0.598552451494005,
+    0.11301979520530785
+  ],
+  "settled_speed": 3.222850310541187e-12,
+  "physics_parameters": "Controlled assumptions, not measured real-object properties",
+  "assets_license": "CC-BY-4.0",
+  "xml_license": "MIT",
+  "source": "https://github.com/kevinzakka/mujoco_scanned_objects/tree/main/models/Marc_Anthony_Strictly_Curls_Curl_Envy_Perfect_Curl_Cream_6_fl_oz_bottle"
+}

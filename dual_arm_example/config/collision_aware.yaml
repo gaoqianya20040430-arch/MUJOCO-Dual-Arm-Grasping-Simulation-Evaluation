@@ -1,0 +1,8 @@
+# Opt-in collision-aware IK with the original Cartesian min-jerk timing.
+planning:
+  profile: minjerk
+  collision_mode: reject
+  collision_avoidance: true
+  collision_margin: 0.005
+  collision_detection_distance: 0.06
+  collision_tolerance: 0.001

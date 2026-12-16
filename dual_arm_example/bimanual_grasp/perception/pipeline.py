@@ -22,10 +22,12 @@ from .pairing import PairParams, pair_grasps
 from .pointcloud import fuse_views, tsdf_fuse
 from .preprocess import process_object_cloud
 from .shape_model import build_shape_model
+from .surface_geometry import multiscale_geometry
 
 
 @dataclass
 class PerceptionParams:
+    save_rgbd: bool = False
     lookat: tuple = (0.0, 0.6, 0.04)        # workspace prior (where objects are placed), not the GT pose
     distance: float = 0.6
     width: int = 640
@@ -108,9 +110,16 @@ def run_scene(scene_path: Path, out_dir: Path, pp: PerceptionParams, settle_step
             "pair_scores": [gp.score for gp in pairs]}
     out_dir.mkdir(parents=True, exist_ok=True)
     save_candidates(out_dir / f"candidates_{scene}.npz", cands, meta)
+    descriptors, descriptor_names = multiscale_geometry(pts, nrm)
     np.savez_compressed(out_dir / f"cloud_{scene}.npz", fused=fused, points=pts, normals=nrm,
                         patch_centers=shape.patch_centers, patch_normals=shape.patch_normals,
-                        family_dirs=shape.family_dirs, family_of_patch=shape.family_of_patch)
+                        family_dirs=shape.family_dirs, family_of_patch=shape.family_of_patch,
+                        geometry_features=descriptors, geometry_feature_names=np.array(descriptor_names))
+    if pp.save_rgbd:
+        np.savez_compressed(out_dir / f'observations_{scene}.npz',
+                            rgb=np.stack([v.rgb for v in views]),depth=np.stack([v.depth for v in views]),
+                            K=np.stack([v.K for v in views]),T_wc=np.stack([v.T_wc for v in views]),
+                            object_masks=np.stack(masks),view_names=np.array([v.name for v in views]))
     timings["total"] = time.perf_counter() - t0
 
     gt_mins, gt_maxs, *_ = object_aabb_world(model, data, obj.collision_geom_ids)
@@ -121,6 +130,8 @@ def run_scene(scene_path: Path, out_dir: Path, pp: PerceptionParams, settle_step
         "shape_class": shape.shape_class, "extent": shape.extent.round(4).tolist(),
         "gt_extent": (gt_maxs - gt_mins).round(4).tolist(),
         "n_patches": int(len(shape.patch_centers)), "n_families": int(len(shape.family_dirs)),
+        "geometry_feature_names": descriptor_names,
+        "geometry_feature_means": descriptors.mean(0).tolist(),
         "n_single_grasps": len(singles), "pairing": pstats, "n_candidates": len(cands),
         "mean_single_score": float(np.mean([s.score for s in singles])) if singles else 0.0,
         "mean_pair_score": float(np.mean([p.score for p in pairs])) if pairs else 0.0,
@@ -143,10 +154,12 @@ def main(argv=None):
     ap.add_argument("--seeds", type=int, default=800, help="seed points for single-arm sampling")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--figures", action="store_true")
+    ap.add_argument("--save-rgbd", action="store_true", help="save raw RGB/depth/calibration/masks for learned backends")
     ap.add_argument("--config", default=str(PROJECT_ROOT / "config" / "default.yaml"))
     a = ap.parse_args(argv)
     cfg = load_config(a.config if Path(a.config).exists() else None)
     pp = PerceptionParams(masking=a.masking, fusion=a.fusion, seed=a.seed)
+    pp.save_rgbd = a.save_rgbd
     pp.pairing.n_pairs = a.num_pairs
     pp.pairing.pregrasp_offset = cfg.stage.pregrasp_offset
     pp.sampler.n_seeds = a.seeds

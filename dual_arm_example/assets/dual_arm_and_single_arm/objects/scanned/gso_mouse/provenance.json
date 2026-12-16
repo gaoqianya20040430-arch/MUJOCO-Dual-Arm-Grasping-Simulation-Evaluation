@@ -1,0 +1,40 @@
+{
+  "name": "gso_mouse",
+  "upstream_name": "Razer_Taipan_Black_Ambidextrous_Gaming_Mouse",
+  "scene": "assets\\dual_arm_and_single_arm\\scenes\\scene_gso_mouse.xml",
+  "native_extent_m": [
+    0.12254299885378314,
+    0.17452600240983,
+    0.04017199904037631
+  ],
+  "settled_extent_m": [
+    0.12087792315296662,
+    0.17193222739485592,
+    0.03819771433460451
+  ],
+  "candidate_aabb_extent_m": [
+    0.13479798630876377,
+    0.18458980373079503,
+    0.06232542551322888
+  ],
+  "assumed_mass_kg": 0.19999999999989956,
+  "friction": [
+    1.2,
+    0.02,
+    0.002
+  ],
+  "scale": 1.0,
+  "collision_geoms": 32,
+  "settled_bottom_m": -1.2750444325105963e-05,
+  "settled_aabb_bottom_m": -0.01912011287513941,
+  "settled_center_m": [
+    -0.011062684748035907,
+    0.5986603136534436,
+    0.012042599881475028
+  ],
+  "settled_speed": 5.807799093089587e-13,
+  "physics_parameters": "Controlled assumptions, not measured real-object properties",
+  "assets_license": "CC-BY-4.0",
+  "xml_license": "MIT",
+  "source": "https://github.com/kevinzakka/mujoco_scanned_objects/tree/main/models/Razer_Taipan_Black_Ambidextrous_Gaming_Mouse"
+}
