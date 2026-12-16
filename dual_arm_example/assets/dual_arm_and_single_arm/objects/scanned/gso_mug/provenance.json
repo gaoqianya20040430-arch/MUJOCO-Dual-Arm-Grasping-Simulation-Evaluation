@@ -1,0 +1,40 @@
+{
+  "name": "gso_mug",
+  "upstream_name": "ACE_Coffee_Mug_Kristen_16_oz_cup",
+  "scene": "assets\\dual_arm_and_single_arm\\scenes\\scene_gso_mug.xml",
+  "native_extent_m": [
+    0.12632199825814477,
+    0.09062399834546575,
+    0.13493600496357372
+  ],
+  "settled_extent_m": [
+    0.12433904369216078,
+    0.08874772251447327,
+    0.13371020877260179
+  ],
+  "candidate_aabb_extent_m": [
+    0.13412270552415836,
+    0.09921643350977571,
+    0.16757766772455052
+  ],
+  "assumed_mass_kg": 0.20000000000003396,
+  "friction": [
+    1.2,
+    0.02,
+    0.002
+  ],
+  "scale": 1.0,
+  "collision_geoms": 32,
+  "settled_bottom_m": -2.144412711570058e-05,
+  "settled_aabb_bottom_m": -0.015991445254858114,
+  "settled_center_m": [
+    0.005300831072651894,
+    0.5998843758805503,
+    0.06779738860741716
+  ],
+  "settled_speed": 2.323841890295951e-12,
+  "physics_parameters": "Controlled assumptions, not measured real-object properties",
+  "assets_license": "CC-BY-4.0",
+  "xml_license": "MIT",
+  "source": "https://github.com/kevinzakka/mujoco_scanned_objects/tree/main/models/ACE_Coffee_Mug_Kristen_16_oz_cup"
+}

@@ -1,0 +1,112 @@
+{
+  "repository": "https://github.com/pantor/ruckig",
+  "commit": "4b30fdc917360740092b6a07baa263876d9ba15d",
+  "license": "MIT",
+  "scope": "Unmodified local state-to-state core; cloud client omitted. bridge.cpp is project-specific.",
+  "files": [
+    {
+      "path": "include/ruckig/block.hpp",
+      "sha": "0adc8387bb36160712ee7d728e25b9416fa35139"
+    },
+    {
+      "path": "include/ruckig/brake.hpp",
+      "sha": "3695ac54372cf4c38ff61c8992bba3aeb169fb60"
+    },
+    {
+      "path": "include/ruckig/calculator.hpp",
+      "sha": "b82e5021a7aad23845c3e683161e096ff92502ba"
+    },
+    {
+      "path": "include/ruckig/calculator_target.hpp",
+      "sha": "644eab3e63481f0f2affe9692979a65f1498fabf"
+    },
+    {
+      "path": "include/ruckig/error.hpp",
+      "sha": "dd2936dee23da988f0e07bffbf8248a8b95d9f5a"
+    },
+    {
+      "path": "include/ruckig/input_parameter.hpp",
+      "sha": "92f01fdfdba78f0eebc7a747a9bad4b0a64a4f4c"
+    },
+    {
+      "path": "include/ruckig/output_parameter.hpp",
+      "sha": "cc2b554de676ea6309e02837ddc846703b5098e7"
+    },
+    {
+      "path": "include/ruckig/position.hpp",
+      "sha": "57ab884a703721028dcec50ac44963332542f4bb"
+    },
+    {
+      "path": "include/ruckig/profile.hpp",
+      "sha": "c465bc340bbb5f96927ad0707136b34a701701dc"
+    },
+    {
+      "path": "include/ruckig/result.hpp",
+      "sha": "6cf115621428cdecba7cf9dd35d6e1234effcf00"
+    },
+    {
+      "path": "include/ruckig/roots.hpp",
+      "sha": "71895cae98e24b6dc9b56de98c8152be910263f7"
+    },
+    {
+      "path": "include/ruckig/ruckig.hpp",
+      "sha": "30a179a1a00e6f4f20d97baba0dd8f7aa74f94df"
+    },
+    {
+      "path": "include/ruckig/trajectory.hpp",
+      "sha": "1e602b068312aa605377c6376a278b7ff2274c28"
+    },
+    {
+      "path": "include/ruckig/utils.hpp",
+      "sha": "778d5fa03fce7d6172ad1bf9044b002d2ac922c9"
+    },
+    {
+      "path": "include/ruckig/velocity.hpp",
+      "sha": "467931c1a782d817f885555b411213c6cf89b916"
+    },
+    {
+      "path": "src/ruckig/brake.cpp",
+      "sha": "4d25f4544d5c96b9c640a2149d8355734f25d5c8"
+    },
+    {
+      "path": "src/ruckig/position_first_step1.cpp",
+      "sha": "2e7b1243334a240003f025315e5da614fbbb0e66"
+    },
+    {
+      "path": "src/ruckig/position_first_step2.cpp",
+      "sha": "956166027522c200c8321b651fb16ea113341eaf"
+    },
+    {
+      "path": "src/ruckig/position_second_step1.cpp",
+      "sha": "04ebf60f41a05e1de78e670008874f2b740faccf"
+    },
+    {
+      "path": "src/ruckig/position_second_step2.cpp",
+      "sha": "ffc5761c2e5f8fd125eec7cb3a30dce2e11ae30f"
+    },
+    {
+      "path": "src/ruckig/position_third_step1.cpp",
+      "sha": "aea660fc4de3017b7db89b800d5ac65b88497530"
+    },
+    {
+      "path": "src/ruckig/position_third_step2.cpp",
+      "sha": "3ce5bd6ece2aa1ed8b1cf591b0635835a5c42dc7"
+    },
+    {
+      "path": "src/ruckig/velocity_second_step1.cpp",
+      "sha": "058c8d8c03f46b74458d369136eacadf6166027a"
+    },
+    {
+      "path": "src/ruckig/velocity_second_step2.cpp",
+      "sha": "f3d15aed6f76eee47c2893b95a730d0246bb97ee"
+    },
+    {
+      "path": "src/ruckig/velocity_third_step1.cpp",
+      "sha": "d94ad7011ab5522a85e8557f65374789cdbd4c57"
+    },
+    {
+      "path": "src/ruckig/velocity_third_step2.cpp",
+      "sha": "d50855a2d0aa9b48fe786cb6136fa95e6b56ac4c"
+    }
+  ]
+}

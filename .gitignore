@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.uv-cache/
+.gso-transfer/
+.planning-build/
+.planning-deps/
+.graspgenx-venv/
+.graspgenx-runtime/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated outputs (runs are timestamped; regenerate with run_eval.py / run_perception.py / run_analysis.py)
+/results/
+dual_arm_example/results/*
+*.log

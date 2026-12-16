@@ -1,0 +1,61 @@
+# M2 draft. Not an executable evaluator preset and NOT frozen for testing.
+protocol_version: 0
+status: draft_not_frozen
+milestone: M2
+environment:
+  support: tabletop
+  selected_by_user: true
+  tabletop_height_m: 0.20
+  table_size_m: [0.80, 0.70, 0.04]
+  table_center_xy_m: [0.0, 0.65]
+  geometry_validation_scope: current_10_development_plus_70_new_static_proxies
+  new_baseline_required: true
+  legacy_candidate_transfer_baseline: completed_seed1_10_development_objects
+  full_perception_baseline_required: true
+  full_perception_baseline_status: completed_seeds1_2_3_current_10_development_objects
+  full_perception_baseline_result: results/tabletop_sensing_v1_campaign
+  third_seed_replication_result: results/tabletop_seed3_v1/formal
+  ground_results_role: historical_development_only
+  initial_robot_collision_validation_required: true
+  new_static_geometry_result: results/gso_geometry_v2/manifest.json
+  new_asset_visual_review: config/gso_asset_review_v2.json
+  note: All80 static proxies pass tabletop checks;9 new assets have semantic rigidity or disconnected-component flags. Static qualification does not establish benchmark eligibility or graspability.
+objects:
+  split_file: object_split.json
+  target_total: 80
+  target_development: 40
+  target_test: 40
+  selection_before_execution_labels: true
+  provisional_shortlist: results/gso_shortlist_v2/shortlist.json
+  asset_integrity: results/gso_assets_v2/asset_integrity.json
+  family_review: results/gso_family_review_v2/manifest.json
+  shortlist_status: all70_acquired_static_qualified_visual_reviewed_9_semantic_flags_not_split
+  provisional_unflagged_total_including_known10: 71
+seeds:
+  development: [1, 2, 3]
+  test: [4001, 4002, 4003, 4004, 4005]
+  test_execution_allowed: false
+  test_execution_milestone: M6
+randomization_draft:
+  mass_kg: [0.1, 0.5]
+  object_sliding_friction: [0.4, 1.2]
+  solref_jitter: pending_specification
+  contact_friction_mixing_must_be_audited: true
+  support_contact_audit: results/tabletop_contact_audit_v1/audit.json
+  observed_contact_floor: Object friction0.4 or0.8 produces support contact friction1.0 in all10 nominal scenes;1.2 produces1.2. Effective ranges require explicit protocol design.
+metrics:
+  - fixed_budget_precision_at_5_and_10
+  - physical_success_n_over_N
+  - collision_free_success_n_over_N
+  - post_close_drop_n_over_lift_entrants
+  - object_success_coverage
+statistics:
+  cluster_unit: object
+  average_initializations_within_object: true
+  same_candidate_comparisons: descriptive_exact_mcnemar_with_dependence_caveat
+freeze_blockers:
+  - resolve_9_prelabel_semantic_eligibility_flags_and_replenish_if_retaining_target80
+  - finish_near_duplicate_family_review_before_split
+  - stratified_split_and_asset_hashes
+  - randomization_and_budget_specification
+  - complete_protocol_review_before_freeze

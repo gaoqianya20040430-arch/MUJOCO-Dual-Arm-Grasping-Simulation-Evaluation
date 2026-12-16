@@ -1,3 +1,104 @@
+# Scanned-object geometry sensing pilot
+
+GraspMoE OBB augmentation has also been tested while preserving the saved
+diffusion predictions exactly. Under shared execution budgets, sparse augmentation
+gave 326/656 (49.7%) versus the prior hybrid's 318/656; dense top-and-side sampling
+gave 319/656 but increased objects with a successful grasp from 5/10 to 8/10.
+Mouse and scissors remain unsolved, and dense sampling regressed some easy objects.
+See the [geometry augmentation ablation and real simulation replays](docs/graspmoe_geometry_augmentation.md).
+
+Optional source-balanced hybrid candidates and soft collision-risk ranking are
+now available. On the existing ten objects with two new shared initial-joint
+perturbations (0.005 rad), equal-budget evaluation gave rule 301/656 (45.9%),
+simple fusion 287/656 (43.8%), and fusion + soft ranking 318/656 (48.5%). The
+default rule method is retained: bowls regressed and difficult-object coverage
+did not improve. See [the protocol, results and commands](docs/hybrid_candidates_validation.md).
+
+The project now contains ten Google Scanned Objects models. The perception module
+exports 18-D multi-scale PCA surface features and optionally saves raw five-view
+RGB-D/calibration/masks with `run_perception.py --save-rgbd`. A local random-forest
+grasp-ranking pilot is evaluated with leave-one-object-out folds; it did not beat
+the existing top-five ranking and is not enabled by default. Pretrained grasp/point
+encoders have been researched. A first pretrained GraspGen-X mug run is now complete.
+
+See [expanded-object results and geometry-learning notes](docs/expanded_objects_and_geometry_learning.md).
+
+GraspGen-X now has an optional server adapter with explicit MuJoCo TCP calibration,
+point-cloud SHA256 binding, geometric filtering and bimanual pairing. CUDA PyTorch
+and official weights are installed. In-process inference avoids a localhost ZMQ
+timeout: 100 predictions produced 29 mug pairs, with 15/29 successful executions
+(51.7%, versus the earlier rule method's 32/40). This first run does not show an
+improvement; 11 of 14 failures involved inter-gripper collisions. The rule method
+remains the default. See [setup, results and comparison commands](docs/graspgenx_integration.md).
+
+An optional `--pair-screen` now checks the real fingertip collision boxes during
+straight approach and sampled closing before pair ranking/NMS. In a ten-object
+paired development run, network successes changed from 69/139 to 70/121 and
+collision failures from 62 to 36. Candidate coverage stayed at six objects; this
+does not establish a general improvement over the rule method. The comparison
+preset also restores MuJoCo solver warm-start state between trials. See the
+[screening report](docs/pair_collision_screening.md) for discarded successes,
+limitations and full reproducible results. Existing default behavior is unchanged.
+
+# Optional collision-aware trajectory planning
+
+The original min-jerk timing remains the default. Two explicit presets are available:
+
+```powershell
+cd dual_arm_example
+# Original timing + robot/environment collision avoidance and command rejection
+python run_eval.py --config config/collision_aware.yaml --method visual --scenes gso_mug gso_bowl gso_mouse --candidates-dir results/scanned_objects/perception --headless
+
+# Ruckig timing + the same collision constraints (install ruckig, or build the vendored Windows bridge)
+python tools/build_ruckig.py
+python run_eval.py --config config/ruckig_collision.yaml --method visual --scenes gso_mug gso_bowl gso_mouse --candidates-dir results/scanned_objects/perception --headless
+```
+
+Ruckig time-parameterizes the existing Cartesian segments; it does not impose joint
+acceleration/jerk limits after IK or provide global obstacle search. Collision checks
+cover enabled model collision geoms at control ticks and before issuing commands;
+they are not continuous swept-volume guarantees. Normal finger/object grasp contacts
+are allowed. See [the experiment report](docs/planning_optimization_evaluation.md).
+
+# v2 quick start (refactored pipeline)
+
+> The sections further down describe the original v1 script. Since v2 the code lives in the
+> `dual_arm_example/bimanual_grasp/` package; the v1 script is preserved in `dual_arm_example/legacy/`.
+> Full change report (Chinese): [docs/work_report.md](docs/work_report.md).
+
+```bash
+cd dual_arm_example
+pip install -r requirements.txt
+
+# 1) visual 6-DoF candidates: 5-view RGB-D -> point cloud -> single-arm grasps -> bimanual pairs
+python run_perception.py --figures                    # -> results/visual_candidates/
+
+# 2) closed-loop evaluation (5 stages, min-jerk point-to-point planning between stages)
+python run_eval.py --method visual --headless         # or --method aabb (baseline)
+python run_eval.py --method aabb --scenes cup mug     # with the MuJoCo viewer
+python run_eval.py --no-planning ...                  # v1 behaviour (hold target, fixed time)
+python run_eval.py --set stage.lift_height=0.2 --repeat 5 --qpos-noise 0.01
+
+# 3) figures, tables, dataset
+python run_analysis.py results/<run_a> results/<run_b> --out results/analysis
+
+# tests (pytest optional)
+python tests/test_core.py
+```
+
+| package module | role |
+|---|---|
+| `config.py` + `config/default.yaml` | every parameter in one place (dataclasses, `--set key=value`) |
+| `sim.py` | MuJoCo/mink context, arm handles, IK step, gravity compensation |
+| `planning.py` | min-jerk SE(3) point-to-point planner, via-point obstacle avoidance, dual-arm sync |
+| `evaluator.py` | 5-stage grasp evaluation, failure reasons, quality score |
+| `candidates.py` | candidate data type, AABB baseline sampler, npz save/load in the object frame |
+| `perception/` | rendering, fusion, filtering, shape model, 6-DoF sampling, bimanual pairing |
+| `analysis/` | aggregation, report figures/tables, dataset export |
+| `tools/` | primitive object/scene generator, scene sanity check |
+
+---
+
 # 📘 README (English Version)
   
 # Dual-Arm Grasp Pair Evaluation System (Scheme B)

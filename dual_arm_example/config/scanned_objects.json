@@ -1,0 +1,1817 @@
+{
+  "repository": "https://github.com/kevinzakka/mujoco_scanned_objects",
+  "assets_license": "CC-BY-4.0",
+  "xml_license": "MIT",
+  "objects": [
+    {
+      "name": "gso_mug",
+      "upstream_name": "ACE_Coffee_Mug_Kristen_16_oz_cup",
+      "files": [
+        {
+          "name": "model.obj",
+          "sha": "1f8ab02b20a3698d12470fb78e6ed079e4dc2b41",
+          "size": 700612
+        },
+        {
+          "name": "model.xml",
+          "sha": "b57fd02f6aa2031c2f57c01354eacf09192710c9",
+          "size": 4531
+        },
+        {
+          "name": "model_collision_0.obj",
+          "sha": "4117ecd4ad236f993df2d0cb7cf40e01612f3153",
+          "size": 1903
+        },
+        {
+          "name": "model_collision_1.obj",
+          "sha": "49c5b03b373de997f9e08569112e22c17cae4ac7",
+          "size": 1536
+        },
+        {
+          "name": "model_collision_10.obj",
+          "sha": "b65180e01b50cdabe664b08dd4ae68c66df751e7",
+          "size": 2169
+        },
+        {
+          "name": "model_collision_11.obj",
+          "sha": "ebd054548a8ac5b43118d0014236d94f80ccb56f",
+          "size": 1317
+        },
+        {
+          "name": "model_collision_12.obj",
+          "sha": "73029366b74dcb377e4015459554b3a8596f3213",
+          "size": 1468
+        },
+        {
+          "name": "model_collision_13.obj",
+          "sha": "5adb879b9d23c5b6d4f02bff7be68dae9645a6cb",
+          "size": 2498
+        },
+        {
+          "name": "model_collision_14.obj",
+          "sha": "75c9362cda037ce1a9de027deb29ba9495b1a67d",
+          "size": 1632
+        },
+        {
+          "name": "model_collision_15.obj",
+          "sha": "f03117cc05f4aa99fb35651c510bd467f22a3157",
+          "size": 1375
+        },
+        {
+          "name": "model_collision_16.obj",
+          "sha": "64057cdeeb3ccd36ca5a3f4d6902d192cacfc4c2",
+          "size": 1117
+        },
+        {
+          "name": "model_collision_17.obj",
+          "sha": "012c2bae4784854a1410f8e49c84a0fb60195379",
+          "size": 2313
+        },
+        {
+          "name": "model_collision_18.obj",
+          "sha": "495177186b7e466e9f41d7b34c9b46e3919b0963",
+          "size": 1267
+        },
+        {
+          "name": "model_collision_19.obj",
+          "sha": "99838b00b9aefb71c9d4f1dee950c1c1020076bb",
+          "size": 1615
+        },
+        {
+          "name": "model_collision_2.obj",
+          "sha": "38d07858637100917041ec7064ca4383267d1d03",
+          "size": 1805
+        },
+        {
+          "name": "model_collision_20.obj",
+          "sha": "30c58b773868800cf522b31ecdb97c04317af130",
+          "size": 996
+        },
+        {
+          "name": "model_collision_21.obj",
+          "sha": "c06a63f1eedb5c4ef770749a1f66a05415147234",
+          "size": 1514
+        },
+        {
+          "name": "model_collision_22.obj",
+          "sha": "14f7ca271c1a685d041a9ee56ccbe5e1b59179e3",
+          "size": 1577
+        },
+        {
+          "name": "model_collision_23.obj",
+          "sha": "5e0e5d966a91fec7f91b1199d29d1bde33406643",
+          "size": 2311
+        },
+        {
+          "name": "model_collision_24.obj",
+          "sha": "9577829499221234d7e39e8068d3c72df65fa177",
+          "size": 1518
+        },
+        {
+          "name": "model_collision_25.obj",
+          "sha": "6afcf450ffcbb0f36994a7f8058cd5506c8e0b2b",
+          "size": 1333
+        },
+        {
+          "name": "model_collision_26.obj",
+          "sha": "0d924d50c4d07753fe0045ccece33941a1727621",
+          "size": 1894
+        },
+        {
+          "name": "model_collision_27.obj",
+          "sha": "1c2fd8189a8333a0c896188332d7e6cf9ee6ad15",
+          "size": 1100
+        },
+        {
+          "name": "model_collision_28.obj",
+          "sha": "2b71a907d4352ed04e698463905e107ac456a4a6",
+          "size": 1794
+        },
+        {
+          "name": "model_collision_29.obj",
+          "sha": "0100583c18d10b76e31b4aaee823cdf7968cae59",
+          "size": 696
+        },
+        {
+          "name": "model_collision_3.obj",
+          "sha": "6d3d66993ddfde1aa6f3611233b9a2c3d2d5b0ca",
+          "size": 2032
+        },
+        {
+          "name": "model_collision_30.obj",
+          "sha": "09e3eeb77cf35927be96e0f79357d2f59bb265ba",
+          "size": 2197
+        },
+        {
+          "name": "model_collision_31.obj",
+          "sha": "07e32b0aba48b4fcd96c0377c192121c1b941ffa",
+          "size": 644
+        },
+        {
+          "name": "model_collision_4.obj",
+          "sha": "2bbf1a4b7043357bf2c82842aaf1653960543922",
+          "size": 1733
+        },
+        {
+          "name": "model_collision_5.obj",
+          "sha": "f271dcef89af3fa7cb7152de65b1e55d1acc4ea9",
+          "size": 2568
+        },
+        {
+          "name": "model_collision_6.obj",
+          "sha": "2ddb9cb23288bd0d7a61002816f3e7bf3ddca9cc",
+          "size": 1787
+        },
+        {
+          "name": "model_collision_7.obj",
+          "sha": "c73a7baeb646d0b43a05e417cc2d127f9e23a5d2",
+          "size": 2108
+        },
+        {
+          "name": "model_collision_8.obj",
+          "sha": "bcf9dc72d97033bf9316094342aed6683dd1c387",
+          "size": 2949
+        },
+        {
+          "name": "model_collision_9.obj",
+          "sha": "758e3f8d3e04f1bda4cf2b94c63be06d42ebd9c7",
+          "size": 1328
+        },
+        {
+          "name": "texture.png",
+          "sha": "29f1cb7444b8d20f80e135dfed5e4e58621656dc",
+          "size": 580380
+        }
+      ]
+    },
+    {
+      "name": "gso_bowl",
+      "upstream_name": "Cole_Hardware_Bowl_Scirocco_YellowBlue",
+      "files": [
+        {
+          "name": "model.obj",
+          "sha": "5b3677176e80604428cd047e9714db0127ecfecb",
+          "size": 643562
+        },
+        {
+          "name": "model.xml",
+          "sha": "b57fd02f6aa2031c2f57c01354eacf09192710c9",
+          "size": 4531
+        },
+        {
+          "name": "model_collision_0.obj",
+          "sha": "c1c285a2dd949dc2dbce5dcf636f52d7da26ac9f",
+          "size": 2997
+        },
+        {
+          "name": "model_collision_1.obj",
+          "sha": "a37f28b4fabf790d7792df387164f865a8c98c90",
+          "size": 2747
+        },
+        {
+          "name": "model_collision_10.obj",
+          "sha": "85783fcade5ecd2107a590aaaa4f52a9b8435d3b",
+          "size": 2648
+        },
+        {
+          "name": "model_collision_11.obj",
+          "sha": "e54511f1865e67bed6e6398e549d3063c9a6110e",
+          "size": 3025
+        },
+        {
+          "name": "model_collision_12.obj",
+          "sha": "d377d096ab300bf1b06bb209a1c316aea0150c95",
+          "size": 3737
+        },
+        {
+          "name": "model_collision_13.obj",
+          "sha": "3c482f102d1b8c6fe914b01879166a35617dbdb1",
+          "size": 2501
+        },
+        {
+          "name": "model_collision_14.obj",
+          "sha": "523c7b946f068b479dacb92ecb2208d3a0255a61",
+          "size": 2096
+        },
+        {
+          "name": "model_collision_15.obj",
+          "sha": "ef51889ed0ba7296e0ea374ab5154445e43c0efb",
+          "size": 3797
+        },
+        {
+          "name": "model_collision_16.obj",
+          "sha": "91843f3036e57f632357e9964ef65aeaabf894ff",
+          "size": 1469
+        },
+        {
+          "name": "model_collision_17.obj",
+          "sha": "86bb100686924f7041d3d41e22b2af87fbe193fd",
+          "size": 1304
+        },
+        {
+          "name": "model_collision_18.obj",
+          "sha": "3acd0621065387695b9f15fd3911cfc1e2376780",
+          "size": 2463
+        },
+        {
+          "name": "model_collision_19.obj",
+          "sha": "695e9816c570a2dd3e719e2717dac48aa168429d",
+          "size": 1573
+        },
+        {
+          "name": "model_collision_2.obj",
+          "sha": "1deb5e40f35518d31a2cf802a9f536530814404c",
+          "size": 2494
+        },
+        {
+          "name": "model_collision_20.obj",
+          "sha": "baf9b057b128c4f62472b76974ceaf7bc481b15d",
+          "size": 2276
+        },
+        {
+          "name": "model_collision_21.obj",
+          "sha": "3007260504e30fd850605fedd25371a20cdcde62",
+          "size": 2823
+        },
+        {
+          "name": "model_collision_22.obj",
+          "sha": "847d800eda3854b713fe6ecf6f0f8387f8418c20",
+          "size": 3027
+        },
+        {
+          "name": "model_collision_23.obj",
+          "sha": "a679f79f82faa7f202135e4f59141ff49f300364",
+          "size": 1341
+        },
+        {
+          "name": "model_collision_24.obj",
+          "sha": "29e6b91b26598fff6a46f53d7668619b51302e94",
+          "size": 1840
+        },
+        {
+          "name": "model_collision_25.obj",
+          "sha": "bd6b9d384448fc5bd332f2220f8969b00c23d2a5",
+          "size": 2122
+        },
+        {
+          "name": "model_collision_26.obj",
+          "sha": "d20948c1807a217d7a77681b330cc3d1e1909d73",
+          "size": 1934
+        },
+        {
+          "name": "model_collision_27.obj",
+          "sha": "a9471c74d7aed89e758cb0fa3c47675ae14fd099",
+          "size": 523
+        },
+        {
+          "name": "model_collision_28.obj",
+          "sha": "70b3680459e33a9eedc0c71f57667c3bdfc75914",
+          "size": 2546
+        },
+        {
+          "name": "model_collision_29.obj",
+          "sha": "3a5fb197b1bca566ec1843195cf239cf842bdc94",
+          "size": 940
+        },
+        {
+          "name": "model_collision_3.obj",
+          "sha": "3867ab5ecd7f85d2ca3a90fdbbf2fc4cd3432365",
+          "size": 1135
+        },
+        {
+          "name": "model_collision_30.obj",
+          "sha": "bc4eb9fa57b28a0cefa5f23c6ab72a23da3a7026",
+          "size": 1793
+        },
+        {
+          "name": "model_collision_31.obj",
+          "sha": "0a2e85452544c297062d5e3b153f555a54e6d762",
+          "size": 1899
+        },
+        {
+          "name": "model_collision_4.obj",
+          "sha": "a6b68f81cfb95b2426093221dbf2d65f520629fc",
+          "size": 2108
+        },
+        {
+          "name": "model_collision_5.obj",
+          "sha": "307e2e83d42f7aab3e60ec3de390620c12d5e06b",
+          "size": 1469
+        },
+        {
+          "name": "model_collision_6.obj",
+          "sha": "fe0801d9a861cc6175621372e91bf1583d107297",
+          "size": 1375
+        },
+        {
+          "name": "model_collision_7.obj",
+          "sha": "054797f3881b1a62742f7b0a30f07889e5b1385a",
+          "size": 1359
+        },
+        {
+          "name": "model_collision_8.obj",
+          "sha": "9808a0506d8ff00715c6b1d2f5405054bc153c3c",
+          "size": 3250
+        },
+        {
+          "name": "model_collision_9.obj",
+          "sha": "07643b367609783d8d78f74d0b9e03f870b5681f",
+          "size": 2784
+        },
+        {
+          "name": "texture.png",
+          "sha": "0ef7ae68255e697611f86161c8b693ad0657525a",
+          "size": 485299
+        }
+      ]
+    },
+    {
+      "name": "gso_mouse",
+      "upstream_name": "Razer_Taipan_Black_Ambidextrous_Gaming_Mouse",
+      "files": [
+        {
+          "name": "model.obj",
+          "sha": "1e449ad00e214b2d22176f9e566fb517e9582e6d",
+          "size": 2159698
+        },
+        {
+          "name": "model.xml",
+          "sha": "b57fd02f6aa2031c2f57c01354eacf09192710c9",
+          "size": 4531
+        },
+        {
+          "name": "model_collision_0.obj",
+          "sha": "8ade6a9fbede41325c0efc2d994917420587b2da",
+          "size": 3804
+        },
+        {
+          "name": "model_collision_1.obj",
+          "sha": "c22b221a6e87ada9ab6e9c51de9072949b542c61",
+          "size": 1867
+        },
+        {
+          "name": "model_collision_10.obj",
+          "sha": "7e6a95013812b6e04a9414c4c84a15144e356d41",
+          "size": 1112
+        },
+        {
+          "name": "model_collision_11.obj",
+          "sha": "6a85885bef67c40b0ee8ff8beca9947c2751f043",
+          "size": 1282
+        },
+        {
+          "name": "model_collision_12.obj",
+          "sha": "5ef206824a7dcb5169f0732bb577a1a184030183",
+          "size": 699
+        },
+        {
+          "name": "model_collision_13.obj",
+          "sha": "503a9b9d519497c15eb7d83265b96072a9db753f",
+          "size": 860
+        },
+        {
+          "name": "model_collision_14.obj",
+          "sha": "bbf0c708426d0e25874941da925456a8c19d4601",
+          "size": 2264
+        },
+        {
+          "name": "model_collision_15.obj",
+          "sha": "391f53ae04ac8faf0f87f536c7846b1489323aed",
+          "size": 1414
+        },
+        {
+          "name": "model_collision_16.obj",
+          "sha": "9ee9bf83fac820ffc6704c56356fb238a61b4529",
+          "size": 822
+        },
+        {
+          "name": "model_collision_17.obj",
+          "sha": "bc5053192ad3d365ad021595a653679713075c28",
+          "size": 889
+        },
+        {
+          "name": "model_collision_18.obj",
+          "sha": "5e90d4ff6b4caa77c7b53cc8412ec4fb24287980",
+          "size": 869
+        },
+        {
+          "name": "model_collision_19.obj",
+          "sha": "89c4ffe8ae9ae093e6f78a952ff56481e99cfb1b",
+          "size": 576
+        },
+        {
+          "name": "model_collision_2.obj",
+          "sha": "1ee6417c905af1647c8764b34731fa8f99265ab5",
+          "size": 3072
+        },
+        {
+          "name": "model_collision_20.obj",
+          "sha": "83f7c716da0dc197b84388fb50161e0c8c5c1810",
+          "size": 699
+        },
+        {
+          "name": "model_collision_21.obj",
+          "sha": "77ea2f3d13c23397357eafe65b599df07ed02d24",
+          "size": 996
+        },
+        {
+          "name": "model_collision_22.obj",
+          "sha": "dd8071bf6fabd0a71d3c3e9a1e86df460fcb0fef",
+          "size": 1549
+        },
+        {
+          "name": "model_collision_23.obj",
+          "sha": "dd0ed4a8994f7324ea577687b8a66ec6eaf94f26",
+          "size": 512
+        },
+        {
+          "name": "model_collision_24.obj",
+          "sha": "f48acd720beb9b4374db76989709b814788fffce",
+          "size": 641
+        },
+        {
+          "name": "model_collision_25.obj",
+          "sha": "eab5d706a6306f27174a48c25ea3b8a2c87baee6",
+          "size": 695
+        },
+        {
+          "name": "model_collision_26.obj",
+          "sha": "b06cf0e453ca63009f2bc15496eaab265c14a6d7",
+          "size": 582
+        },
+        {
+          "name": "model_collision_27.obj",
+          "sha": "cbfc8c69de0d2983d9c9c49730ef8e0707b7962d",
+          "size": 1220
+        },
+        {
+          "name": "model_collision_28.obj",
+          "sha": "c49c5f45ebdacf34b56904eada7b3ef8e4d0c18a",
+          "size": 915
+        },
+        {
+          "name": "model_collision_29.obj",
+          "sha": "c89b75d0200e5739c9ff7ac03f0e2eff8862a991",
+          "size": 353
+        },
+        {
+          "name": "model_collision_3.obj",
+          "sha": "fb94e835398f9925b067a81d3b15ab396be4857f",
+          "size": 1666
+        },
+        {
+          "name": "model_collision_30.obj",
+          "sha": "eb6f05560f14873cb44c9679083bcb4936d24d92",
+          "size": 408
+        },
+        {
+          "name": "model_collision_31.obj",
+          "sha": "210b191be85b1d784ffcf6082652a00f6041ca4e",
+          "size": 408
+        },
+        {
+          "name": "model_collision_4.obj",
+          "sha": "1f86412f679e3d1bf1732c569ea9eb3ca61744fd",
+          "size": 3063
+        },
+        {
+          "name": "model_collision_5.obj",
+          "sha": "9612599539ae4763f86c10db88d561a943aa545f",
+          "size": 1102
+        },
+        {
+          "name": "model_collision_6.obj",
+          "sha": "c9074d84af41325dd4cf9e838715856581546d03",
+          "size": 1201
+        },
+        {
+          "name": "model_collision_7.obj",
+          "sha": "515f6271b9de2b9b657ef907c093e84bd6bbbe78",
+          "size": 1468
+        },
+        {
+          "name": "model_collision_8.obj",
+          "sha": "7cec16a2149e40545d450343d945eb549e8db3ec",
+          "size": 1349
+        },
+        {
+          "name": "model_collision_9.obj",
+          "sha": "d7cdb52fdc824f02eea9b0319dbf3742dce725f4",
+          "size": 1164
+        },
+        {
+          "name": "texture.png",
+          "sha": "ebd4b8551bf9d4cb251eb413b25713e31f0f7158",
+          "size": 557546
+        }
+      ]
+    },
+    {
+      "name": "gso_frypan",
+      "upstream_name": "Chefmate_8_Frypan",
+      "files": [
+        {
+          "name": "model.obj",
+          "sha": "86de34dffaaf81eacf649ae7370470ded17e2054",
+          "size": 595988
+        },
+        {
+          "name": "model.xml",
+          "sha": "b57fd02f6aa2031c2f57c01354eacf09192710c9",
+          "size": 4531
+        },
+        {
+          "name": "model_collision_0.obj",
+          "sha": "63709bda90c7b2a0fc9199c362e7b2f7f95abb74",
+          "size": 1762
+        },
+        {
+          "name": "model_collision_1.obj",
+          "sha": "79e81b62e05d3c2281ce5fab0555d0cc4c69641e",
+          "size": 1081
+        },
+        {
+          "name": "model_collision_10.obj",
+          "sha": "d6f941a298b47915ced3ef872d35a00c7f5c864e",
+          "size": 942
+        },
+        {
+          "name": "model_collision_11.obj",
+          "sha": "b7d50bfe85b7ebef4042fab5ca21c35328761118",
+          "size": 1125
+        },
+        {
+          "name": "model_collision_12.obj",
+          "sha": "2cb0a1fd9d4c1380317cb57309a1719f03afa7ab",
+          "size": 1832
+        },
+        {
+          "name": "model_collision_13.obj",
+          "sha": "9359034a0241c635a1ae5f4460add0408fe8f2c0",
+          "size": 1425
+        },
+        {
+          "name": "model_collision_14.obj",
+          "sha": "5e12ca525c216fec6944f4e75375f659eb73c1da",
+          "size": 1385
+        },
+        {
+          "name": "model_collision_15.obj",
+          "sha": "6816921284df9836ffb88a97e0fee2e86ea007b0",
+          "size": 1304
+        },
+        {
+          "name": "model_collision_16.obj",
+          "sha": "396f2b7753ec65653703b41e16e80f54113161d0",
+          "size": 701
+        },
+        {
+          "name": "model_collision_17.obj",
+          "sha": "f63398a25991ad6419d30f7433556d6586f6d950",
+          "size": 1244
+        },
+        {
+          "name": "model_collision_18.obj",
+          "sha": "942ce3745cd7514479b75d745ba89deb77fa2043",
+          "size": 647
+        },
+        {
+          "name": "model_collision_19.obj",
+          "sha": "bc8bd021c57e5f696baf3d1f15d53ed4759ab463",
+          "size": 573
+        },
+        {
+          "name": "model_collision_2.obj",
+          "sha": "1869d7a7ff590bfb264435f343d38979f0ed1b32",
+          "size": 1138
+        },
+        {
+          "name": "model_collision_20.obj",
+          "sha": "98be8b205ddd0961c8b0fb190832dd53a725e555",
+          "size": 1508
+        },
+        {
+          "name": "model_collision_21.obj",
+          "sha": "38540b867b9cfcb96b5ec856642fd14d22533099",
+          "size": 886
+        },
+        {
+          "name": "model_collision_22.obj",
+          "sha": "2d18356e99b958cdffefe782c4f1c87c2564b928",
+          "size": 818
+        },
+        {
+          "name": "model_collision_23.obj",
+          "sha": "061ec591911cf88d2fea25ab49aefb0e4530c4f7",
+          "size": 1008
+        },
+        {
+          "name": "model_collision_24.obj",
+          "sha": "05847504c107aa0bebfdca0b2eba23a458e90ae2",
+          "size": 701
+        },
+        {
+          "name": "model_collision_25.obj",
+          "sha": "830e364219bbf9d0c7e443d557ae9c54daf7c0ad",
+          "size": 960
+        },
+        {
+          "name": "model_collision_26.obj",
+          "sha": "a127cf2d361dd8d349d47951ad53e7ca94cf5583",
+          "size": 899
+        },
+        {
+          "name": "model_collision_27.obj",
+          "sha": "e48933ad142e1a9ecbca8dedf1cf044dc3dbe93c",
+          "size": 767
+        },
+        {
+          "name": "model_collision_28.obj",
+          "sha": "eefa48540719bacf7c4fd31711efe8adc0014d3b",
+          "size": 693
+        },
+        {
+          "name": "model_collision_29.obj",
+          "sha": "f8bde9d68ff39381b979eb9687a4788d79845946",
+          "size": 759
+        },
+        {
+          "name": "model_collision_3.obj",
+          "sha": "caf1d653502b99261b9299f0fecf881effb3a7a9",
+          "size": 1433
+        },
+        {
+          "name": "model_collision_30.obj",
+          "sha": "23e9b8ead2b566d4007b152808f84efbf437476a",
+          "size": 590
+        },
+        {
+          "name": "model_collision_31.obj",
+          "sha": "bf8ba32ceb97265649ba65e9daa731691db36f23",
+          "size": 829
+        },
+        {
+          "name": "model_collision_4.obj",
+          "sha": "e6f527b393ec1ba407fdd8effc687cb09ccb88e1",
+          "size": 1731
+        },
+        {
+          "name": "model_collision_5.obj",
+          "sha": "484363e585f6e9997447a744f89385ecc27bc78e",
+          "size": 1636
+        },
+        {
+          "name": "model_collision_6.obj",
+          "sha": "8e73acb45f275587dcd792e0a6b8b8b0ae688be3",
+          "size": 1513
+        },
+        {
+          "name": "model_collision_7.obj",
+          "sha": "98643e46c0c7214c3ee3ce758ed3fabd3e229bea",
+          "size": 1412
+        },
+        {
+          "name": "model_collision_8.obj",
+          "sha": "e255e7b5180cf6417d562dd885a35c73dd4dedef",
+          "size": 1244
+        },
+        {
+          "name": "model_collision_9.obj",
+          "sha": "2c6286980d16d055d25040a6c51b0d81848c106e",
+          "size": 809
+        },
+        {
+          "name": "texture.png",
+          "sha": "4d6bf490f74a5f9d3a154ba394a5416125f97feb",
+          "size": 752681
+        }
+      ]
+    },
+    {
+      "name": "gso_hammer",
+      "upstream_name": "Cole_Hardware_Hammer_Black",
+      "files": [
+        {
+          "name": "model.obj",
+          "sha": "af853dedd3e872c7eca754720e21f2496259bdaa",
+          "size": 491519
+        },
+        {
+          "name": "model.xml",
+          "sha": "b57fd02f6aa2031c2f57c01354eacf09192710c9",
+          "size": 4531
+        },
+        {
+          "name": "model_collision_0.obj",
+          "sha": "455e3ee87fceeb5874a9fb916e662d51f5ed4e62",
+          "size": 1113
+        },
+        {
+          "name": "model_collision_1.obj",
+          "sha": "a7e90c629db3225c27fd5f4f7e3e42dba110e425",
+          "size": 823
+        },
+        {
+          "name": "model_collision_10.obj",
+          "sha": "d8f88261dbc3becaa1d36797d6434dddb5c8a098",
+          "size": 1382
+        },
+        {
+          "name": "model_collision_11.obj",
+          "sha": "7ceef506621eb378cd8beabfba6e1e124bd03d63",
+          "size": 928
+        },
+        {
+          "name": "model_collision_12.obj",
+          "sha": "331677129fc8cedf9fdd3d2555ebd4a3fc39335f",
+          "size": 899
+        },
+        {
+          "name": "model_collision_13.obj",
+          "sha": "77a700a5def2f11146780c68fa0ea244407900b0",
+          "size": 992
+        },
+        {
+          "name": "model_collision_14.obj",
+          "sha": "2ebd589adb31df4b6a3df96d9185ededeaf0f5a7",
+          "size": 954
+        },
+        {
+          "name": "model_collision_15.obj",
+          "sha": "aabcc1ac70eec008b631648dd45a8cc6cf6898da",
+          "size": 934
+        },
+        {
+          "name": "model_collision_16.obj",
+          "sha": "7157158d57e48a77b82beef5f7bdaae64352b9a1",
+          "size": 879
+        },
+        {
+          "name": "model_collision_17.obj",
+          "sha": "a4e6affd8bf24d15dc300c453e79665262d23644",
+          "size": 512
+        },
+        {
+          "name": "model_collision_18.obj",
+          "sha": "342d9d7bc4b07059fda8e4e0452d0443e4fe77c1",
+          "size": 522
+        },
+        {
+          "name": "model_collision_19.obj",
+          "sha": "fc9efe0c6c7fa7cb7389501d6a1e179a4bc4b47d",
+          "size": 703
+        },
+        {
+          "name": "model_collision_2.obj",
+          "sha": "589a8cb1ca9d500d9d2f65cc72bab1f94900646e",
+          "size": 1936
+        },
+        {
+          "name": "model_collision_20.obj",
+          "sha": "19225f838bb3f8a05ff53092ff09fff93bbee5f8",
+          "size": 944
+        },
+        {
+          "name": "model_collision_21.obj",
+          "sha": "93770c055000949c4ab2ea38e8d54d882153a3d1",
+          "size": 576
+        },
+        {
+          "name": "model_collision_22.obj",
+          "sha": "638922feef3d785529cc4b1c9731b9c167fae383",
+          "size": 518
+        },
+        {
+          "name": "model_collision_23.obj",
+          "sha": "6df8f691108c78ca5e23584f412ec700917a10f5",
+          "size": 404
+        },
+        {
+          "name": "model_collision_24.obj",
+          "sha": "46aac7b46f9b706f326c59e63a4dca531555a0c3",
+          "size": 639
+        },
+        {
+          "name": "model_collision_25.obj",
+          "sha": "8ca77003879ea2792a0e3c48a0874be386f45e37",
+          "size": 755
+        },
+        {
+          "name": "model_collision_26.obj",
+          "sha": "0b7356362f4c35b8991838f53531ab880d92a5ab",
+          "size": 514
+        },
+        {
+          "name": "model_collision_27.obj",
+          "sha": "4339acc35791decf24d38f7a16441a3964e63b6d",
+          "size": 521
+        },
+        {
+          "name": "model_collision_28.obj",
+          "sha": "0fcc4e802d1c992026d855bb1b5d6198cc80f81c",
+          "size": 703
+        },
+        {
+          "name": "model_collision_29.obj",
+          "sha": "0b1575ce3f67df2e03c2b72375c9fc61100d18d2",
+          "size": 520
+        },
+        {
+          "name": "model_collision_3.obj",
+          "sha": "384356ffd4d2fe250781aac2a524c86240658e92",
+          "size": 1246
+        },
+        {
+          "name": "model_collision_30.obj",
+          "sha": "dc37528c1b42cc22bde60fabc0925551e0e25ac4",
+          "size": 463
+        },
+        {
+          "name": "model_collision_31.obj",
+          "sha": "ec3fa4babe93662eaf776efa974bb611024bbba0",
+          "size": 403
+        },
+        {
+          "name": "model_collision_4.obj",
+          "sha": "5355b7ace9338a148425bab5b77455489148c7c5",
+          "size": 1945
+        },
+        {
+          "name": "model_collision_5.obj",
+          "sha": "a21c0cb4a4aa69e9e8b5d610440d92f55e2020cf",
+          "size": 1741
+        },
+        {
+          "name": "model_collision_6.obj",
+          "sha": "93d6d2807927de4ec285ae120bcb52dacb5f30ba",
+          "size": 1959
+        },
+        {
+          "name": "model_collision_7.obj",
+          "sha": "5c54a7a7079da536d6661f2d2322444fc08238a7",
+          "size": 946
+        },
+        {
+          "name": "model_collision_8.obj",
+          "sha": "099e1aefbad1e434e329d81b1c54601f22daa36e",
+          "size": 2020
+        },
+        {
+          "name": "model_collision_9.obj",
+          "sha": "7aa9b20c2890e41fd2d445d7a9337df5f3d4b624",
+          "size": 959
+        },
+        {
+          "name": "texture.png",
+          "sha": "06c1d565633b7f8f14360ca1e27f6bc4fcb20e9f",
+          "size": 233156
+        }
+      ]
+    },
+    {
+      "name": "gso_scissors",
+      "upstream_name": "Diamond_Visions_Scissors_Red",
+      "files": [
+        {
+          "name": "model.obj",
+          "sha": "54dc0f383bf42576d7112ec9236245953a04d138",
+          "size": 436565
+        },
+        {
+          "name": "model.xml",
+          "sha": "b57fd02f6aa2031c2f57c01354eacf09192710c9",
+          "size": 4531
+        },
+        {
+          "name": "model_collision_0.obj",
+          "sha": "74a003ec961d70b6ef44b05c559383d20388fc29",
+          "size": 1546
+        },
+        {
+          "name": "model_collision_1.obj",
+          "sha": "6ae67a48e8909ae2b483ee839d9ff58a4f302369",
+          "size": 1062
+        },
+        {
+          "name": "model_collision_10.obj",
+          "sha": "9b814a0994eb90034113618892aa90d8ebeceb57",
+          "size": 1282
+        },
+        {
+          "name": "model_collision_11.obj",
+          "sha": "00c91674b7d49ee400666f5463d50298004be048",
+          "size": 868
+        },
+        {
+          "name": "model_collision_12.obj",
+          "sha": "21c52f3fa1c0855abf164e93353a42961116bad7",
+          "size": 686
+        },
+        {
+          "name": "model_collision_13.obj",
+          "sha": "6a9ed4acb6b0ecd9ec2c71a2eda0c4e1e64a36ee",
+          "size": 1040
+        },
+        {
+          "name": "model_collision_14.obj",
+          "sha": "75cc51bfff92dcc1f09eaacdd93a7ea8ae0838ce",
+          "size": 522
+        },
+        {
+          "name": "model_collision_15.obj",
+          "sha": "29fc41a71f06659fa237c034ba66d7cd3538eaa3",
+          "size": 687
+        },
+        {
+          "name": "model_collision_16.obj",
+          "sha": "0472f73641ea0d91d769324b6d25100ee58c91d5",
+          "size": 406
+        },
+        {
+          "name": "model_collision_17.obj",
+          "sha": "a79ab35fdf169e399feb92dfadf5ff02f5da197f",
+          "size": 1242
+        },
+        {
+          "name": "model_collision_18.obj",
+          "sha": "f8ae0ed0edda1335397ddfd86ca4dc10fd5e14d1",
+          "size": 632
+        },
+        {
+          "name": "model_collision_19.obj",
+          "sha": "af012a6b705bcf81a2335d23de75de1e7edf385e",
+          "size": 459
+        },
+        {
+          "name": "model_collision_2.obj",
+          "sha": "731de585dd9cf6329240ebd091450eb6d464f845",
+          "size": 745
+        },
+        {
+          "name": "model_collision_20.obj",
+          "sha": "5e1b74ea2e975e9f616af413fcc648e8818b0292",
+          "size": 447
+        },
+        {
+          "name": "model_collision_21.obj",
+          "sha": "0947d481731cd94f39d4b4559125de381fbfbfd7",
+          "size": 883
+        },
+        {
+          "name": "model_collision_22.obj",
+          "sha": "65dce6127386dec9e5c8690a541edf5542ed6f5d",
+          "size": 584
+        },
+        {
+          "name": "model_collision_23.obj",
+          "sha": "909d5f784668b099d92d759f1299eb79a13ea2b9",
+          "size": 745
+        },
+        {
+          "name": "model_collision_24.obj",
+          "sha": "5f6875cdbd2815c0d9038e8ec0c39ec6c539c04f",
+          "size": 627
+        },
+        {
+          "name": "model_collision_25.obj",
+          "sha": "7405c5c04dd32ecd526c9b504eef10b694c3928c",
+          "size": 777
+        },
+        {
+          "name": "model_collision_26.obj",
+          "sha": "ba933f41d1298c5897bef7f1eb820022e77708c4",
+          "size": 630
+        },
+        {
+          "name": "model_collision_27.obj",
+          "sha": "becf81faa3dc6ab7a415a4e065d22757fa0fd815",
+          "size": 570
+        },
+        {
+          "name": "model_collision_28.obj",
+          "sha": "e2bf4f33ac042d9e4d2060e68b287fdad6d0a489",
+          "size": 400
+        },
+        {
+          "name": "model_collision_29.obj",
+          "sha": "244c6abfaaad4fd89183062d55d8ff92cb66aac5",
+          "size": 520
+        },
+        {
+          "name": "model_collision_3.obj",
+          "sha": "3ae7c9ddb59cf830836a6e24935dac9dac592cbf",
+          "size": 1159
+        },
+        {
+          "name": "model_collision_30.obj",
+          "sha": "205379761b05e3014f272b68b9befda2c780a1e1",
+          "size": 400
+        },
+        {
+          "name": "model_collision_31.obj",
+          "sha": "c73863cc26cae4a0f17334161422f7708d8a11a5",
+          "size": 687
+        },
+        {
+          "name": "model_collision_4.obj",
+          "sha": "38e143cd0eaf8780af4939d4fcb93b593314498c",
+          "size": 937
+        },
+        {
+          "name": "model_collision_5.obj",
+          "sha": "6121703a173df3d3b4e31d7c5a1b2ff18dacb94c",
+          "size": 1340
+        },
+        {
+          "name": "model_collision_6.obj",
+          "sha": "9272462acc1d121a5a94546dec87a4967d60d53f",
+          "size": 1074
+        },
+        {
+          "name": "model_collision_7.obj",
+          "sha": "34273fb1d391ac3ed292f2b75787f45e32c6d474",
+          "size": 1128
+        },
+        {
+          "name": "model_collision_8.obj",
+          "sha": "94f8f26cbe056347a2b8ada870132ac8b853e5bd",
+          "size": 772
+        },
+        {
+          "name": "model_collision_9.obj",
+          "sha": "99ea62048fa87d4a563c714b1d7663c4de9951df",
+          "size": 556
+        },
+        {
+          "name": "texture.png",
+          "sha": "2811b5b91131a57cc41d49cdadacc84d4a9a3c58",
+          "size": 298012
+        }
+      ]
+    },
+    {
+      "name": "gso_airplane",
+      "upstream_name": "Air_Hogs_Wind_Flyers_Set_Airplane_Red",
+      "files": [
+        {
+          "name": "model.obj",
+          "sha": "e26decd5c1452e7ec689ebcf7aeaf68ebfeb4566",
+          "size": 387796
+        },
+        {
+          "name": "model.xml",
+          "sha": "b57fd02f6aa2031c2f57c01354eacf09192710c9",
+          "size": 4531
+        },
+        {
+          "name": "model_collision_0.obj",
+          "sha": "4955a5fb538b0eea540b569ce1ab7f3129635ca9",
+          "size": 893
+        },
+        {
+          "name": "model_collision_1.obj",
+          "sha": "bd3267c605ac3be0b304535a87374463d60ed1b5",
+          "size": 1077
+        },
+        {
+          "name": "model_collision_10.obj",
+          "sha": "fd6c96cf3338d702ffb1f0bbf239f641aa59df41",
+          "size": 1195
+        },
+        {
+          "name": "model_collision_11.obj",
+          "sha": "b3620fb6ed7ebd35d1bdb376b2e15c80645b191b",
+          "size": 941
+        },
+        {
+          "name": "model_collision_12.obj",
+          "sha": "cc3ee3d96050f2e40d9a2955311fb4c5bdaf74a3",
+          "size": 1381
+        },
+        {
+          "name": "model_collision_13.obj",
+          "sha": "0d6229569700a658a43994250cea31a8695da515",
+          "size": 1082
+        },
+        {
+          "name": "model_collision_14.obj",
+          "sha": "0fd060cc2ef12ced61ffb176250ebb0cc254e155",
+          "size": 1191
+        },
+        {
+          "name": "model_collision_15.obj",
+          "sha": "c992ed49f67c4f9fc399c5306a25a17098dbd833",
+          "size": 640
+        },
+        {
+          "name": "model_collision_16.obj",
+          "sha": "4911ede7fd2e9a204cd79f00fca82d60b5d4573b",
+          "size": 989
+        },
+        {
+          "name": "model_collision_17.obj",
+          "sha": "8fe66721046fccd30e9a3a45fda093532d2563ab",
+          "size": 835
+        },
+        {
+          "name": "model_collision_18.obj",
+          "sha": "1249f2a9c8b7913a98599f024465ef208b1b8e70",
+          "size": 762
+        },
+        {
+          "name": "model_collision_19.obj",
+          "sha": "eac36ab46e4ba29377bb6d7e012986060ef3a183",
+          "size": 831
+        },
+        {
+          "name": "model_collision_2.obj",
+          "sha": "1d8ac5029dd76f4247ca92b979e66afeddba1b44",
+          "size": 1941
+        },
+        {
+          "name": "model_collision_20.obj",
+          "sha": "d80be1fecf144fc0ca10e59330e6c849911ea276",
+          "size": 712
+        },
+        {
+          "name": "model_collision_21.obj",
+          "sha": "fae57dc6a136ebeeeb649f255e642922d609df1d",
+          "size": 1260
+        },
+        {
+          "name": "model_collision_22.obj",
+          "sha": "91707048eae9fa8b09f7f17f3e6919bd55c2a676",
+          "size": 960
+        },
+        {
+          "name": "model_collision_23.obj",
+          "sha": "eec13a72bfe7dfdebbd2dcde1bfe9e18370a782e",
+          "size": 945
+        },
+        {
+          "name": "model_collision_24.obj",
+          "sha": "ae02eba4e78ef442ef87646ee1bcb668c18a86f7",
+          "size": 532
+        },
+        {
+          "name": "model_collision_25.obj",
+          "sha": "63531fdcba5fb5ad99edd6daf196e8e00d0a6a70",
+          "size": 894
+        },
+        {
+          "name": "model_collision_26.obj",
+          "sha": "88cd70b4532460d2782feb027151a833d9db4121",
+          "size": 463
+        },
+        {
+          "name": "model_collision_27.obj",
+          "sha": "7ba9dd598f8fd32cef017a49fd99f508dd42f924",
+          "size": 1002
+        },
+        {
+          "name": "model_collision_28.obj",
+          "sha": "9e435d2820a56db95855080088bc6f093b66caea",
+          "size": 759
+        },
+        {
+          "name": "model_collision_29.obj",
+          "sha": "fc15349e15eeaf90f98d232a8704f538cac21e94",
+          "size": 403
+        },
+        {
+          "name": "model_collision_3.obj",
+          "sha": "cf9f943b2f76c8be4dd5a1c286b92650ea445187",
+          "size": 1662
+        },
+        {
+          "name": "model_collision_30.obj",
+          "sha": "91ee7bd54a1e3493d06fc577ac7e054b396682d7",
+          "size": 568
+        },
+        {
+          "name": "model_collision_31.obj",
+          "sha": "f0dda536cec7bf26961a824847c01d9cd277188f",
+          "size": 746
+        },
+        {
+          "name": "model_collision_4.obj",
+          "sha": "df5d4a7f4f8ed121ed16641592bebb3e5ca8c02a",
+          "size": 1050
+        },
+        {
+          "name": "model_collision_5.obj",
+          "sha": "91c0a36ab70d79e70509accdd73848f4bc752be1",
+          "size": 1075
+        },
+        {
+          "name": "model_collision_6.obj",
+          "sha": "59bcac23a035ba4d586ebb39d66e19fbebac8b4f",
+          "size": 1325
+        },
+        {
+          "name": "model_collision_7.obj",
+          "sha": "951ad2aca2c442a4a3d82d62e39c31ad2a9ebebc",
+          "size": 860
+        },
+        {
+          "name": "model_collision_8.obj",
+          "sha": "7d5d03729a3813bacf7c79547913c70bd691af75",
+          "size": 1303
+        },
+        {
+          "name": "model_collision_9.obj",
+          "sha": "8a756f391ce02cb99023f73b706c309ef4d2ef67",
+          "size": 1662
+        },
+        {
+          "name": "texture.png",
+          "sha": "11a184f7b6736a8ea484385bc9c450e5adc9e227",
+          "size": 610737
+        }
+      ]
+    },
+    {
+      "name": "gso_rhino",
+      "upstream_name": "Schleich_African_Black_Rhino",
+      "files": [
+        {
+          "name": "model.obj",
+          "sha": "52a2f39c2863a4e18402074d9afa7434663e5d62",
+          "size": 785547
+        },
+        {
+          "name": "model.xml",
+          "sha": "b57fd02f6aa2031c2f57c01354eacf09192710c9",
+          "size": 4531
+        },
+        {
+          "name": "model_collision_0.obj",
+          "sha": "df1346a250b0994b9d9d121e60b5ac0425a4a950",
+          "size": 2280
+        },
+        {
+          "name": "model_collision_1.obj",
+          "sha": "7dcbd7e6148d133ae5a1d5510a9ac3b98178b212",
+          "size": 1395
+        },
+        {
+          "name": "model_collision_10.obj",
+          "sha": "e675f96fa7d9032ce2e44752faf5ae3ac9422483",
+          "size": 2691
+        },
+        {
+          "name": "model_collision_11.obj",
+          "sha": "f7fcaff53b60b495c68f8ea6fd0da67029575e40",
+          "size": 2176
+        },
+        {
+          "name": "model_collision_12.obj",
+          "sha": "d691c3d35a3f919bc071b8b5803392616319b070",
+          "size": 875
+        },
+        {
+          "name": "model_collision_13.obj",
+          "sha": "288934897cc5707a5b5bb82c615278e3aec586d1",
+          "size": 1355
+        },
+        {
+          "name": "model_collision_14.obj",
+          "sha": "e01c1beacecae1baa90379135fe7892c8bcf63e6",
+          "size": 2176
+        },
+        {
+          "name": "model_collision_15.obj",
+          "sha": "3b9fa8d16dda25185db7cc1636c1eea91feeeab6",
+          "size": 1497
+        },
+        {
+          "name": "model_collision_16.obj",
+          "sha": "759c7e8117891991876ff59b6eb9ff71ac76bac8",
+          "size": 1249
+        },
+        {
+          "name": "model_collision_17.obj",
+          "sha": "9c9433e6890e7ab7f02110791a0fcbbd9eb84b69",
+          "size": 1666
+        },
+        {
+          "name": "model_collision_18.obj",
+          "sha": "438c0ac68844e28a2ed7b9739ce24a3812fbfc98",
+          "size": 2234
+        },
+        {
+          "name": "model_collision_19.obj",
+          "sha": "5f083c60874f7f6c5d208c57a3b43df233b85f47",
+          "size": 1408
+        },
+        {
+          "name": "model_collision_2.obj",
+          "sha": "49b9c520f9c6a932e05354fbf0d58636fc38dab4",
+          "size": 631
+        },
+        {
+          "name": "model_collision_20.obj",
+          "sha": "3e4e3e527c1226cb783716bc83c04252cdbbae06",
+          "size": 2002
+        },
+        {
+          "name": "model_collision_21.obj",
+          "sha": "192a9a0ac747bd01bbfdeaf1f806cba09feaa4db",
+          "size": 1944
+        },
+        {
+          "name": "model_collision_22.obj",
+          "sha": "ade5a138ba1b38ab1b984d6fd248159c68f730c8",
+          "size": 1302
+        },
+        {
+          "name": "model_collision_23.obj",
+          "sha": "4761c8ea4d5ea54615dc14d54ba76d9f1a8fd519",
+          "size": 935
+        },
+        {
+          "name": "model_collision_24.obj",
+          "sha": "b38f405d9629bc87606d6964ed54a92729d6b0a3",
+          "size": 942
+        },
+        {
+          "name": "model_collision_25.obj",
+          "sha": "e8c3ad3f52a153df8bb754cda7eda4b4b989257d",
+          "size": 1302
+        },
+        {
+          "name": "model_collision_26.obj",
+          "sha": "f476f69f1c0a513e38372369ef78de8328223983",
+          "size": 2460
+        },
+        {
+          "name": "model_collision_27.obj",
+          "sha": "6338fd6e2bc805156279e0655e73adb4d47e47a5",
+          "size": 833
+        },
+        {
+          "name": "model_collision_28.obj",
+          "sha": "9cb8d82468e3185b14e0206b617d6e4eb0b9b67b",
+          "size": 1141
+        },
+        {
+          "name": "model_collision_29.obj",
+          "sha": "88a0211cc22ff0a3529ef029e4a5d7d9d3882334",
+          "size": 463
+        },
+        {
+          "name": "model_collision_3.obj",
+          "sha": "0ff30b41f5362aeaa4544f11c95f3b3e23ac7b3b",
+          "size": 2121
+        },
+        {
+          "name": "model_collision_30.obj",
+          "sha": "cb7c12465962aba71cf525da49931af27c412f99",
+          "size": 1372
+        },
+        {
+          "name": "model_collision_31.obj",
+          "sha": "ca3ecfda57d3e5697d6803025acd044911f087ac",
+          "size": 467
+        },
+        {
+          "name": "model_collision_4.obj",
+          "sha": "cf94a789b039cd3dd15fe7408ef4abdc14197479",
+          "size": 1730
+        },
+        {
+          "name": "model_collision_5.obj",
+          "sha": "d33b01a3bc7886a716f5306043ffcc924cc728b5",
+          "size": 1189
+        },
+        {
+          "name": "model_collision_6.obj",
+          "sha": "ec346e0851dcbe911944f64f267dd9889e0f5b10",
+          "size": 1475
+        },
+        {
+          "name": "model_collision_7.obj",
+          "sha": "86dfc5f76deae534cdea2a77e0f71e61169552e5",
+          "size": 752
+        },
+        {
+          "name": "model_collision_8.obj",
+          "sha": "6b2442cde15b2b873d412ff92bca9a4a302e2ddb",
+          "size": 1358
+        },
+        {
+          "name": "model_collision_9.obj",
+          "sha": "009a6ed902ab5dbe99f0645bc57633adaf57fd49",
+          "size": 982
+        },
+        {
+          "name": "texture.png",
+          "sha": "d31d2054016367ab631a21f7bd5a5e7a355c5e9f",
+          "size": 800530
+        }
+      ]
+    },
+    {
+      "name": "gso_bottle",
+      "upstream_name": "Marc_Anthony_Strictly_Curls_Curl_Envy_Perfect_Curl_Cream_6_fl_oz_bottle",
+      "files": [
+        {
+          "name": "model.obj",
+          "sha": "2f955e9d13791ad37655fc4ef0709edfa85a0af9",
+          "size": 296847
+        },
+        {
+          "name": "model.xml",
+          "sha": "b57fd02f6aa2031c2f57c01354eacf09192710c9",
+          "size": 4531
+        },
+        {
+          "name": "model_collision_0.obj",
+          "sha": "9fa09fc7d771bdc13dc60464523c0b00dea195e0",
+          "size": 1524
+        },
+        {
+          "name": "model_collision_1.obj",
+          "sha": "c68cd05e5b0aebda8322fc33e3efb53a72173168",
+          "size": 523
+        },
+        {
+          "name": "model_collision_10.obj",
+          "sha": "75aafb1ebaa3c1d2938661594eb41df26cd6ce0f",
+          "size": 875
+        },
+        {
+          "name": "model_collision_11.obj",
+          "sha": "b0ed2e220b77bcd3f4fd966b4d461ebeb2661bb8",
+          "size": 941
+        },
+        {
+          "name": "model_collision_12.obj",
+          "sha": "b697135a4bbf92723f7b8cb5c2159afada68ff7c",
+          "size": 653
+        },
+        {
+          "name": "model_collision_13.obj",
+          "sha": "33ede58284b26f356f2d0aa9f0e5f0f08eddc86e",
+          "size": 576
+        },
+        {
+          "name": "model_collision_14.obj",
+          "sha": "6e2bb289dd605f8bd099d2460a0b9bd76ba20b7a",
+          "size": 571
+        },
+        {
+          "name": "model_collision_15.obj",
+          "sha": "fc0647b834f46266677c308c571aa6e0191498b6",
+          "size": 887
+        },
+        {
+          "name": "model_collision_16.obj",
+          "sha": "f0ea6cf78a0d1df942f9181ed36f890881d4345e",
+          "size": 711
+        },
+        {
+          "name": "model_collision_17.obj",
+          "sha": "7ac901ef37ff64822bc4c67598762c12bf23b3bf",
+          "size": 764
+        },
+        {
+          "name": "model_collision_18.obj",
+          "sha": "161be33a09527fcc8f680aaa4672bcf1f3487470",
+          "size": 580
+        },
+        {
+          "name": "model_collision_19.obj",
+          "sha": "c78c4b93954320b4640044f6660050b04d06ab88",
+          "size": 886
+        },
+        {
+          "name": "model_collision_2.obj",
+          "sha": "905fb689301ba1856da18c7d3012275f1d918528",
+          "size": 817
+        },
+        {
+          "name": "model_collision_20.obj",
+          "sha": "a0505062dd9bbdd41f7f0c943c0858c7fccf23ec",
+          "size": 404
+        },
+        {
+          "name": "model_collision_21.obj",
+          "sha": "bad82a6963a76d98eff86387697d40f2f83ab3df",
+          "size": 404
+        },
+        {
+          "name": "model_collision_22.obj",
+          "sha": "1543628f3294369ad990d0c930ba82582881d03c",
+          "size": 525
+        },
+        {
+          "name": "model_collision_23.obj",
+          "sha": "27edec1ca4696351a3fbee069d5dfd019ec943d9",
+          "size": 404
+        },
+        {
+          "name": "model_collision_24.obj",
+          "sha": "ea2ae83c88252caf1ac4318433dd8e3482b8dda5",
+          "size": 515
+        },
+        {
+          "name": "model_collision_25.obj",
+          "sha": "07a5601ca6dc6f8258c93b57a63f77670d5ca08f",
+          "size": 408
+        },
+        {
+          "name": "model_collision_26.obj",
+          "sha": "3cd98258f2f55fcfc58d5d09485f86247b115710",
+          "size": 463
+        },
+        {
+          "name": "model_collision_27.obj",
+          "sha": "15f356a20811ee3002643e670cf98c4ace41683c",
+          "size": 404
+        },
+        {
+          "name": "model_collision_28.obj",
+          "sha": "ef5ec78eef983d939a8bff3bf5cb202a5750a1a4",
+          "size": 757
+        },
+        {
+          "name": "model_collision_29.obj",
+          "sha": "932774d1b7ae87f47b5f4e27752a1de2a181a5b8",
+          "size": 404
+        },
+        {
+          "name": "model_collision_3.obj",
+          "sha": "41fb3f0f3305c4a10f3e3cae1b7921c536cd43ac",
+          "size": 642
+        },
+        {
+          "name": "model_collision_30.obj",
+          "sha": "6f1dfbadf16804272481d28d20a1380a161d1877",
+          "size": 454
+        },
+        {
+          "name": "model_collision_31.obj",
+          "sha": "ec542318bd3ae67424edfaaec5fa9027620e370b",
+          "size": 468
+        },
+        {
+          "name": "model_collision_4.obj",
+          "sha": "671df014a003a5e4e5159aeca54932eb398ebe74",
+          "size": 1186
+        },
+        {
+          "name": "model_collision_5.obj",
+          "sha": "2843d887a98c979394a1ba4a0c056e72db0920e3",
+          "size": 527
+        },
+        {
+          "name": "model_collision_6.obj",
+          "sha": "5b608ce559b5a230454084178d06602b08247291",
+          "size": 693
+        },
+        {
+          "name": "model_collision_7.obj",
+          "sha": "5ab879e81f7635403cccddbd4123b4bb473d4433",
+          "size": 945
+        },
+        {
+          "name": "model_collision_8.obj",
+          "sha": "2576bc49f0486113e8e3c3937b06a1517874473c",
+          "size": 643
+        },
+        {
+          "name": "model_collision_9.obj",
+          "sha": "6b5aeea383227d939272ada68431a7a675cdba56",
+          "size": 768
+        },
+        {
+          "name": "texture.png",
+          "sha": "d2c6653bf33077ec3788127f314fbec5ce6b822e",
+          "size": 1020627
+        }
+      ]
+    },
+    {
+      "name": "gso_box",
+      "upstream_name": "KS_Chocolate_Cube_Box_Assortment_By_Neuhaus_2010_Ounces",
+      "files": [
+        {
+          "name": "model.obj",
+          "sha": "4899a29f266dea8503a2146bdf8f935fac45b05c",
+          "size": 909838
+        },
+        {
+          "name": "model.xml",
+          "sha": "b57fd02f6aa2031c2f57c01354eacf09192710c9",
+          "size": 4531
+        },
+        {
+          "name": "model_collision_0.obj",
+          "sha": "5f3c2b905925c07f513bdf8c8b385fba3401b98d",
+          "size": 1877
+        },
+        {
+          "name": "model_collision_1.obj",
+          "sha": "7183546861553ef68ac0d39f2fe0e2cbe5e6eef7",
+          "size": 876
+        },
+        {
+          "name": "model_collision_10.obj",
+          "sha": "41b3083a2c76cfc4f018392d0b7bac039f5594c2",
+          "size": 636
+        },
+        {
+          "name": "model_collision_11.obj",
+          "sha": "5b46a16158498130997ba786daf251c1a364d40e",
+          "size": 2003
+        },
+        {
+          "name": "model_collision_12.obj",
+          "sha": "ec2b4ae2657cc0bade07781a017c3872178dfec2",
+          "size": 982
+        },
+        {
+          "name": "model_collision_13.obj",
+          "sha": "d938da6895c4d8e0f37844e9e647354d8a92b72d",
+          "size": 1181
+        },
+        {
+          "name": "model_collision_14.obj",
+          "sha": "79dcefd2b7b878beadfbc5ca2918c4e353855d68",
+          "size": 454
+        },
+        {
+          "name": "model_collision_15.obj",
+          "sha": "35707a4d685a68520c297d8322e429f7e838e670",
+          "size": 895
+        },
+        {
+          "name": "model_collision_16.obj",
+          "sha": "815692f9168640f60f4ab21a8cdf0a68d9f59b5b",
+          "size": 1250
+        },
+        {
+          "name": "model_collision_17.obj",
+          "sha": "9fbf1760c1153e00ac3e5cfdb86336f5f0ddc915",
+          "size": 1715
+        },
+        {
+          "name": "model_collision_18.obj",
+          "sha": "6925fe0ba749910a2966669e388f13ba7f0396dc",
+          "size": 765
+        },
+        {
+          "name": "model_collision_19.obj",
+          "sha": "635c9b61f64e3084efd2fd2562dea979a6a96cff",
+          "size": 985
+        },
+        {
+          "name": "model_collision_2.obj",
+          "sha": "19f10c7ab957911239d2db9108b16c1578fcac73",
+          "size": 1573
+        },
+        {
+          "name": "model_collision_20.obj",
+          "sha": "bef4d86dad3784c019f128e4ec72bbb833c4ee61",
+          "size": 1197
+        },
+        {
+          "name": "model_collision_21.obj",
+          "sha": "4464e34b5d55d798c155a1d99a980c5db49284ec",
+          "size": 1137
+        },
+        {
+          "name": "model_collision_22.obj",
+          "sha": "597b2afe20abec7f245b7228d8160c843488d558",
+          "size": 1487
+        },
+        {
+          "name": "model_collision_23.obj",
+          "sha": "dcc5a765cb91f5d5aaddf4fd0297f072064ee5d5",
+          "size": 882
+        },
+        {
+          "name": "model_collision_24.obj",
+          "sha": "69465d03c042e43d48c9ad5e0d8c0312fec5e50c",
+          "size": 708
+        },
+        {
+          "name": "model_collision_25.obj",
+          "sha": "075684ac7606bff1f983249c7cb424d2b68a4ec0",
+          "size": 925
+        },
+        {
+          "name": "model_collision_26.obj",
+          "sha": "42781e98129176c0545021134c3d63c2e26f3ca5",
+          "size": 1062
+        },
+        {
+          "name": "model_collision_27.obj",
+          "sha": "0aa4a0eb0ef1c897df06f9237c754059c2959ead",
+          "size": 763
+        },
+        {
+          "name": "model_collision_28.obj",
+          "sha": "7590f04bcddf6db8db8acf1eda9c4c14bee15a48",
+          "size": 404
+        },
+        {
+          "name": "model_collision_29.obj",
+          "sha": "f2a10d5fbe884b9c1608c752fd01375d57889247",
+          "size": 408
+        },
+        {
+          "name": "model_collision_3.obj",
+          "sha": "db0bfe3c4d7a26d317f452563af82766192380bf",
+          "size": 1607
+        },
+        {
+          "name": "model_collision_30.obj",
+          "sha": "7e5ee1e87114c0598da58e5c7f09cd1ff2b35cdb",
+          "size": 400
+        },
+        {
+          "name": "model_collision_31.obj",
+          "sha": "f6f166cee48af3549390a9ce3547b4473fca6671",
+          "size": 412
+        },
+        {
+          "name": "model_collision_4.obj",
+          "sha": "02b1c60adf1ac0b42afd79a372d59c7a987e604e",
+          "size": 1299
+        },
+        {
+          "name": "model_collision_5.obj",
+          "sha": "af6539a81c5d9f9d95dd5229dccb6307fbd832b7",
+          "size": 2001
+        },
+        {
+          "name": "model_collision_6.obj",
+          "sha": "135efaf421cab71a0859836c23ee8efd5741b385",
+          "size": 1051
+        },
+        {
+          "name": "model_collision_7.obj",
+          "sha": "cb1b3a879e1477bdb8a0321f295dbf41db4dc2b5",
+          "size": 2825
+        },
+        {
+          "name": "model_collision_8.obj",
+          "sha": "9fcdc76d9d1c100ea46891f3f18922b0e2c34aed",
+          "size": 1184
+        },
+        {
+          "name": "model_collision_9.obj",
+          "sha": "92a70f3cfb844c82aade141e0cbf091e39bfb76f",
+          "size": 1171
+        },
+        {
+          "name": "texture.png",
+          "sha": "10a494bb857c7ce7ede206b27ed892ae562fbdc3",
+          "size": 623127
+        }
+      ]
+    }
+  ]
+}

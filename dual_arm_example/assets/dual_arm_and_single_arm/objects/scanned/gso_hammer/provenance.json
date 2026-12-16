@@ -1,0 +1,40 @@
+{
+  "name": "gso_hammer",
+  "upstream_name": "Cole_Hardware_Hammer_Black",
+  "scene": "assets\\dual_arm_and_single_arm\\scenes\\scene_gso_hammer.xml",
+  "native_extent_m": [
+    0.29170698913683063,
+    0.06003200106609354,
+    0.09606599710465225
+  ],
+  "settled_extent_m": [
+    0.2893710799198025,
+    0.06004778136895961,
+    0.09454070280392275
+  ],
+  "candidate_aabb_extent_m": [
+    0.3056406405461991,
+    0.08097764688866771,
+    0.11706113359683015
+  ],
+  "assumed_mass_kg": 0.19999999999985715,
+  "friction": [
+    1.2,
+    0.02,
+    0.002
+  ],
+  "scale": 1.0,
+  "collision_geoms": 32,
+  "settled_bottom_m": -1.8119491578778152e-05,
+  "settled_aabb_bottom_m": -0.011461645803964492,
+  "settled_center_m": [
+    0.0008220417970776356,
+    0.5975279060322118,
+    0.04706892099445059
+  ],
+  "settled_speed": 5.5983129275338665e-12,
+  "physics_parameters": "Controlled assumptions, not measured real-object properties",
+  "assets_license": "CC-BY-4.0",
+  "xml_license": "MIT",
+  "source": "https://github.com/kevinzakka/mujoco_scanned_objects/tree/main/models/Cole_Hardware_Hammer_Black"
+}

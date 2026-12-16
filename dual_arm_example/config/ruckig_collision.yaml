@@ -1,0 +1,9 @@
+# Opt-in Cartesian Ruckig timing + differential-IK collision avoidance + command rejection.
+# Unspecified fields use the usual dataclass defaults.
+planning:
+  profile: ruckig
+  collision_mode: reject
+  collision_avoidance: true
+  collision_margin: 0.005
+  collision_detection_distance: 0.06
+  collision_tolerance: 0.001

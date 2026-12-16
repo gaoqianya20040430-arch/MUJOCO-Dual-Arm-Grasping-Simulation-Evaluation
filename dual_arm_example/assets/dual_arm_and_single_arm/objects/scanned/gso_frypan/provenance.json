@@ -1,0 +1,40 @@
+{
+  "name": "gso_frypan",
+  "upstream_name": "Chefmate_8_Frypan",
+  "scene": "assets\\dual_arm_and_single_arm\\scenes\\scene_gso_frypan.xml",
+  "native_extent_m": [
+    0.35577499014916336,
+    0.20434500155853452,
+    0.05502000015497157
+  ],
+  "settled_extent_m": [
+    0.3534810154873327,
+    0.19900147456669465,
+    0.04854140877168144
+  ],
+  "candidate_aabb_extent_m": [
+    0.3586349841525411,
+    0.20989717136843378,
+    0.06801931581560006
+  ],
+  "assumed_mass_kg": 0.2000000000000631,
+  "friction": [
+    1.2,
+    0.02,
+    0.002
+  ],
+  "scale": 1.0,
+  "collision_geoms": 32,
+  "settled_bottom_m": -3.206191102442246e-05,
+  "settled_aabb_bottom_m": -0.009342566064731522,
+  "settled_center_m": [
+    -0.002507581625834504,
+    0.5973245790066151,
+    0.02466709184306851
+  ],
+  "settled_speed": 2.580132940174264e-12,
+  "physics_parameters": "Controlled assumptions, not measured real-object properties",
+  "assets_license": "CC-BY-4.0",
+  "xml_license": "MIT",
+  "source": "https://github.com/kevinzakka/mujoco_scanned_objects/tree/main/models/Chefmate_8_Frypan"
+}

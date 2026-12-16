@@ -1,0 +1,40 @@
+{
+  "name": "gso_airplane",
+  "upstream_name": "Air_Hogs_Wind_Flyers_Set_Airplane_Red",
+  "scene": "assets\\dual_arm_and_single_arm\\scenes\\scene_gso_airplane.xml",
+  "native_extent_m": [
+    0.2683459929520716,
+    0.2720320040655805,
+    0.05025500036456381
+  ],
+  "settled_extent_m": [
+    0.2674492509328659,
+    0.27024707097514505,
+    0.048719295682395636
+  ],
+  "candidate_aabb_extent_m": [
+    0.2724531199727548,
+    0.273333090899642,
+    0.06984175437911325
+  ],
+  "assumed_mass_kg": 0.20000000000009208,
+  "friction": [
+    1.2,
+    0.02,
+    0.002
+  ],
+  "scale": 1.0,
+  "collision_geoms": 32,
+  "settled_bottom_m": -2.312680277442511e-05,
+  "settled_aabb_bottom_m": -0.009942390733052614,
+  "settled_center_m": [
+    -0.004779609766429813,
+    0.6010002995183901,
+    0.024978486456504006
+  ],
+  "settled_speed": 4.245776566964127e-12,
+  "physics_parameters": "Controlled assumptions, not measured real-object properties",
+  "assets_license": "CC-BY-4.0",
+  "xml_license": "MIT",
+  "source": "https://github.com/kevinzakka/mujoco_scanned_objects/tree/main/models/Air_Hogs_Wind_Flyers_Set_Airplane_Red"
+}
